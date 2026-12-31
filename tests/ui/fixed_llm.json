@@ -1,0 +1,4 @@
+{
+  "cause": "{\"cause\":\"unfamiliar_words\",\"words\":[\"canary\",\"p95\"],\"reason\":\"The card used words Mina did not know.\"}",
+  "judge": "{\"verdicts\":[{\"id\":\"d1\",\"about\":\"same\",\"new_fact\":\"\",\"changes_choice\":\"no\",\"why\":\"The same price refresh decision, nothing new.\"}]}"
+}

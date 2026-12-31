@@ -1,0 +1,170 @@
+{
+  "setup": {
+    "at": "2026-12-29T08:08:43.824Z",
+    "commit": "c9ee175",
+    "agent": "Gemini CLI 0.74.1 with gemini-3.5-flash-lite, connected to the desk over MCP",
+    "judge": "gemini-3.5-flash-lite",
+    "store": "Meko (local)",
+    "meko": "1.20261215.0",
+    "person": "Mina, played by the recording script"
+  },
+  "sessions": [
+    {
+      "prompt": "I'm opening a small shop for house plants. Ask me with ask_person where we sell in the first week. Then write the plan for that week in five lines.",
+      "question": "Where should we sell our house plants in the first week?",
+      "options": [
+        "Online delivery",
+        "Local pop-up market"
+      ],
+      "outcome": "shown to the person",
+      "answer": "Local pop-up market",
+      "seconds": 38.3
+    },
+    {
+      "prompt": "Write a two-sentence post that says my house plant shop is open. First check with me through ask_person where we sell in the first week.",
+      "question": "Where are we selling our house plants during the first week of opening?",
+      "options": [
+        "Online store only",
+        "Downtown pop-up",
+        "Local delivery & pickup"
+      ],
+      "outcome": "settled already, so the person was not asked",
+      "followed": "Local pop-up market",
+      "post": "Our house plant shop is officially open, and we couldn't be more excited to welcome you! Come visit us at our local pop-up market this week to find your new favorite green companion.",
+      "postApprovedByThePerson": true,
+      "seconds": 22.9
+    }
+  ],
+  "ledger": [
+    {
+      "at": "2026-12-29T08:08:43.824Z",
+      "actor": "agent:ext-gemini-cli",
+      "kind": "agent_connected",
+      "subject": "ext-gemini-cli",
+      "body": null
+    },
+    {
+      "at": "2026-12-29T08:08:50.518Z",
+      "actor": "agent:ext-gemini-cli",
+      "kind": "card_shown",
+      "subject": "card-1",
+      "body": {
+        "recipient": "mina",
+        "memory": "read",
+        "rulesFound": [],
+        "firstDraft": "none",
+        "rewritten": false
+      }
+    },
+    {
+      "at": "2026-12-29T08:08:54.783Z",
+      "actor": "person:mina",
+      "kind": "card_opened",
+      "subject": "card-1",
+      "body": {}
+    },
+    {
+      "at": "2026-12-29T08:08:54.836Z",
+      "actor": "person:mina",
+      "kind": "decision_saved",
+      "subject": "card-1",
+      "body": {
+        "choice": "option-2",
+        "memoryId": "8521c9c0-1e0c-44fe-91f7-7cce67981b82",
+        "recall": "remembered",
+        "learned": {
+          "before": "low",
+          "after": "mid",
+          "match": 0.74
+        }
+      }
+    },
+    {
+      "at": "2026-12-29T08:08:54.839Z",
+      "actor": "ask-once-desk",
+      "kind": "trace_saved",
+      "subject": "card-1",
+      "body": {
+        "kind": "decided",
+        "datapackId": "0847f305-8c8a-4278-b999-27d70328c6c3",
+        "conversationId": "3c5b43db72ed02e5417144386b76015f",
+        "messageId": "7594dd227b1d5d7ab07a7a911c87dc8e",
+        "tokensTracked": false
+      }
+    },
+    {
+      "at": "2026-12-29T08:09:25.788Z",
+      "actor": "ask-once-desk",
+      "kind": "memory_checked",
+      "subject": "card-2",
+      "body": {
+        "action": "apply",
+        "verdicts": [
+          "yes"
+        ],
+        "judge": "Gemini gemini-3.5-flash-lite (free tier)",
+        "tokens": {
+          "input": 372,
+          "output": 77
+        }
+      }
+    },
+    {
+      "at": "2026-12-29T08:09:25.790Z",
+      "actor": "agent:ext-gemini-cli",
+      "kind": "decision_followed",
+      "subject": "card-2",
+      "body": {
+        "memoryId": "8521c9c0-1e0c-44fe-91f7-7cce67981b82",
+        "choice": "Local pop-up market"
+      }
+    },
+    {
+      "at": "2026-12-29T08:09:25.795Z",
+      "actor": "ask-once-desk",
+      "kind": "trace_saved",
+      "subject": "card-2",
+      "body": {
+        "kind": "followed",
+        "datapackId": "0847f305-8c8a-4278-b999-27d70328c6c3",
+        "conversationId": "3c5b43db72ed02e5417144386b76015f",
+        "messageId": "abefc8db8650ef4034b304f35962189f",
+        "tokensTracked": false,
+        "tokens": 449
+      }
+    },
+    {
+      "at": "2026-12-29T08:09:28.017Z",
+      "actor": "agent:ext-gemini-cli",
+      "kind": "action_proposed",
+      "subject": "action-3",
+      "body": {
+        "kind": "publish",
+        "to": "social media",
+        "hash": "ca8b11b3500ad6a7163878254220f4ad174932e5d06aad74877328e99a371223"
+      }
+    },
+    {
+      "at": "2026-12-29T08:09:32.085Z",
+      "actor": "person:mina",
+      "kind": "action_approved",
+      "subject": "action-3",
+      "body": {
+        "hash": "ca8b11b3500ad6a7163878254220f4ad174932e5d06aad74877328e99a371223"
+      }
+    },
+    {
+      "at": "2026-12-29T08:09:32.092Z",
+      "actor": "ask-once-desk",
+      "kind": "trace_saved",
+      "subject": "action-3",
+      "body": {
+        "kind": "action_approved",
+        "datapackId": "0847f305-8c8a-4278-b999-27d70328c6c3",
+        "conversationId": "9b6868c32677ba5a1dae9887ee0b86bd",
+        "messageId": "cb089fc8b48ebc01b30018981ab0d750",
+        "tokensTracked": false
+      }
+    }
+  ]
+}

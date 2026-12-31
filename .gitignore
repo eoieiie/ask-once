@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.secrets/
+.meko-data/
+.meko-bin/
+*.log
+test-results/
+playwright-report/
+.ask-once/

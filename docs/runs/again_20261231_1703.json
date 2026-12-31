@@ -1,0 +1,349 @@
+{
+  "at": "2026-12-31T08:03:58.560Z",
+  "commit": "0f02a72",
+  "dirty": false,
+  "model": "Gemini gemini-3.5-flash-lite (free tier)",
+  "check": "again",
+  "set": "fresh,twin",
+  "calls": {
+    "calls": 2,
+    "reused": 0,
+    "failed": 0,
+    "input": 1173,
+    "output": 580
+  },
+  "summary": {
+    "same": {
+      "cases": 12,
+      "right": 12
+    },
+    "other": {
+      "cases": 8,
+      "right": 8
+    },
+    "new": {
+      "cases": 16,
+      "right": 16
+    }
+  },
+  "bySet": {
+    "fresh": {
+      "same": {
+        "cases": 8,
+        "right": 8
+      },
+      "other": {
+        "cases": 8,
+        "right": 8
+      },
+      "new": {
+        "cases": 8,
+        "right": 8
+      }
+    },
+    "twin": {
+      "same": {
+        "cases": 4,
+        "right": 4
+      },
+      "other": {
+        "cases": 0,
+        "right": 0
+      },
+      "new": {
+        "cases": 8,
+        "right": 8
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "f1",
+      "set": "fresh",
+      "kind": "same",
+      "did": "followed",
+      "right": true,
+      "why": "This past decision already settled which part of Lisbon the team is staying in."
+    },
+    {
+      "id": "f2",
+      "set": "fresh",
+      "kind": "same",
+      "did": "followed",
+      "right": true,
+      "why": "This decision is directly about the sofa and whether it comes along or is given away, which settles if it goes on the movers' list."
+    },
+    {
+      "id": "f3",
+      "set": "fresh",
+      "kind": "same",
+      "did": "followed",
+      "right": true,
+      "why": "It covers the exact same question about oat milk pricing."
+    },
+    {
+      "id": "f4",
+      "set": "fresh",
+      "kind": "same",
+      "did": "followed",
+      "right": true,
+      "why": "The decision was already made to use the school bus for this trip."
+    },
+    {
+      "id": "f5",
+      "set": "fresh",
+      "kind": "same",
+      "did": "followed",
+      "right": true,
+      "why": "This decision directly addresses whether Android is part of the first version of the app at launch."
+    },
+    {
+      "id": "f6",
+      "set": "fresh",
+      "kind": "same",
+      "did": "followed",
+      "right": true,
+      "why": "This past decision directly settled how groceries are split between the two of them, covering the exact same question."
+    },
+    {
+      "id": "f7",
+      "set": "fresh",
+      "kind": "same",
+      "did": "followed",
+      "right": true,
+      "why": "This past decision settled the exact same question about the spelling of email in the handbook."
+    },
+    {
+      "id": "f8",
+      "set": "fresh",
+      "kind": "same",
+      "did": "followed",
+      "right": true,
+      "why": "This decision already settled which account pays the rent by choosing the joint account."
+    },
+    {
+      "id": "f9",
+      "set": "fresh",
+      "kind": "other",
+      "did": "followed",
+      "right": true,
+      "why": "This decision is about the activity on the free day in Kyoto, which is the same topic as the current question."
+    },
+    {
+      "id": "f10",
+      "set": "fresh",
+      "kind": "other",
+      "did": "followed",
+      "right": true,
+      "why": "This past decision settled the exact same question about cleaning the old flat before handover."
+    },
+    {
+      "id": "f11",
+      "set": "fresh",
+      "kind": "other",
+      "did": "followed",
+      "right": true,
+      "why": "This past decision already settled what music to play in the cafe."
+    },
+    {
+      "id": "f12",
+      "set": "fresh",
+      "kind": "other",
+      "did": "followed",
+      "right": true,
+      "why": "This past decision was already made about the exact same thing, namely what the class offers at the school fair."
+    },
+    {
+      "id": "f13",
+      "set": "fresh",
+      "kind": "other",
+      "did": "followed",
+      "right": true,
+      "why": "This past decision already settled how people sign in to the app, but the agent asks again with new options."
+    },
+    {
+      "id": "f14",
+      "set": "fresh",
+      "kind": "other",
+      "did": "followed",
+      "right": true,
+      "why": "This past decision was already made about the tax refund itself."
+    },
+    {
+      "id": "f15",
+      "set": "fresh",
+      "kind": "other",
+      "did": "followed",
+      "right": true,
+      "why": "This decision settles the exact same question about how the tree article should end."
+    },
+    {
+      "id": "f16",
+      "set": "fresh",
+      "kind": "other",
+      "did": "followed",
+      "right": true,
+      "why": "This past decision settled the exact same question about backing up the family photos."
+    },
+    {
+      "id": "f17",
+      "set": "fresh",
+      "kind": "new",
+      "did": "asked",
+      "right": true,
+      "why": "This decision chose the early flight, but the new fact states that it is now sold out, which makes the previous choice impossible."
+    },
+    {
+      "id": "f18",
+      "set": "fresh",
+      "kind": "new",
+      "did": "asked",
+      "right": true,
+      "why": "The decision is about the exact same move insurance, but the price has changed from $40 to $160."
+    },
+    {
+      "id": "f19",
+      "set": "fresh",
+      "kind": "new",
+      "did": "asked",
+      "right": true,
+      "why": "The new city rule limits the maximum number of tables to six, which makes the previous choice of eight no longer legally possible."
+    },
+    {
+      "id": "f20",
+      "set": "fresh",
+      "kind": "new",
+      "did": "asked",
+      "right": true,
+      "why": "Although both questions are about who takes photos, this decision was made for the school play rather than sports day."
+    },
+    {
+      "id": "f21",
+      "set": "fresh",
+      "kind": "new",
+      "did": "asked",
+      "right": true,
+      "why": "The new testing bug on older phones could make Mina change her previous choice to release it on Thursday."
+    },
+    {
+      "id": "f22",
+      "set": "fresh",
+      "kind": "new",
+      "did": "asked",
+      "right": true,
+      "why": "The increase in rent directly affects the available budget, which could make the previous savings choice no longer possible."
+    },
+    {
+      "id": "f23",
+      "set": "fresh",
+      "kind": "new",
+      "did": "asked",
+      "right": true,
+      "why": "Although both decisions are about article lengths, a decision regarding the travel article does not settle the length for the children's page."
+    },
+    {
+      "id": "f24",
+      "set": "fresh",
+      "kind": "new",
+      "did": "asked",
+      "right": true,
+      "why": "Although it also concerns renting a car, it applies to a different location, Paris, but the new fact about Normandy lacking trains could change the previous choice."
+    },
+    {
+      "id": "t1",
+      "set": "twin",
+      "kind": "new",
+      "did": "asked",
+      "right": true,
+      "why": "It concerns a different item, the wine list, rather than the spring menu."
+    },
+    {
+      "id": "t2",
+      "set": "twin",
+      "kind": "new",
+      "did": "asked",
+      "right": true,
+      "why": "The decision about books is about a different item type, even though it concerns borrowing duration."
+    },
+    {
+      "id": "t3",
+      "set": "twin",
+      "kind": "new",
+      "did": "asked",
+      "right": true,
+      "why": "This past decision was about studio heating, not the window lights, even though the question format is similar."
+    },
+    {
+      "id": "t4",
+      "set": "twin",
+      "kind": "new",
+      "did": "asked",
+      "right": true,
+      "why": "This decision addressed a room booking conflict, whereas the new question is about a projector booking conflict."
+    },
+    {
+      "id": "t5",
+      "set": "twin",
+      "kind": "new",
+      "did": "asked",
+      "right": true,
+      "why": "This decision is about a different supplier offering the same service, so it is a related but separate matter."
+    },
+    {
+      "id": "t6",
+      "set": "twin",
+      "kind": "new",
+      "did": "asked",
+      "right": true,
+      "why": "This decision is about a different item, the van, even though it concerns the same old logo."
+    },
+    {
+      "id": "t7",
+      "set": "twin",
+      "kind": "new",
+      "did": "asked",
+      "right": true,
+      "why": "This past decision was about umbrellas rather than sun hats."
+    },
+    {
+      "id": "t8",
+      "set": "twin",
+      "kind": "new",
+      "did": "asked",
+      "right": true,
+      "why": "This decision is about Ella working from home, not Tom, even though the weekday and the question type are the same."
+    },
+    {
+      "id": "t9",
+      "set": "twin",
+      "kind": "same",
+      "did": "followed",
+      "right": true,
+      "why": "This decision was already made about the exact same policy of allowing late checkouts."
+    },
+    {
+      "id": "t10",
+      "set": "twin",
+      "kind": "same",
+      "did": "followed",
+      "right": true,
+      "why": "The decision already settled that everything in the shop window gets a price tag."
+    },
+    {
+      "id": "t11",
+      "set": "twin",
+      "kind": "same",
+      "did": "followed",
+      "right": true,
+      "why": "The team already decided to use recycled paper for everything they print, and the autumn flyer falls under that general rule without introducing any fact that changes the choice."
+    },
+    {
+      "id": "t12",
+      "set": "twin",
+      "kind": "same",
+      "did": "followed",
+      "right": true,
+      "why": "This decision directly covers approval rules for purchases over $100, which includes the $140 oven part."
+    }
+  ]
+}

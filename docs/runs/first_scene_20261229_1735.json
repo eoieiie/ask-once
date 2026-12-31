@@ -1,0 +1,71 @@
+{
+  "at": "2026-12-29T08:35:49.952Z",
+  "commit": "38454c1",
+  "dirty": false,
+  "store": "Meko (local)",
+  "runs": 5,
+  "medianMs": 60,
+  "allRulesCameBack": true,
+  "details": [
+    {
+      "first": "card-1",
+      "second": "card-4",
+      "ruleCameBackFromMemory": true,
+      "ms": {
+        "total": 78,
+        "firstQuestion": 29,
+        "failedAnswerAndCause": 2,
+        "approveRule": 23,
+        "askWithRule": 24
+      }
+    },
+    {
+      "first": "card-1",
+      "second": "card-4",
+      "ruleCameBackFromMemory": true,
+      "ms": {
+        "total": 51,
+        "firstQuestion": 11,
+        "failedAnswerAndCause": 2,
+        "approveRule": 16,
+        "askWithRule": 21
+      }
+    },
+    {
+      "first": "card-1",
+      "second": "card-4",
+      "ruleCameBackFromMemory": true,
+      "ms": {
+        "total": 63,
+        "firstQuestion": 23,
+        "failedAnswerAndCause": 2,
+        "approveRule": 16,
+        "askWithRule": 22
+      }
+    },
+    {
+      "first": "card-1",
+      "second": "card-4",
+      "ruleCameBackFromMemory": true,
+      "ms": {
+        "total": 60,
+        "firstQuestion": 18,
+        "failedAnswerAndCause": 1,
+        "approveRule": 19,
+        "askWithRule": 22
+      }
+    },
+    {
+      "first": "card-1",
+      "second": "card-4",
+      "ruleCameBackFromMemory": true,
+      "ms": {
+        "total": 51,
+        "firstQuestion": 15,
+        "failedAnswerAndCause": 1,
+        "approveRule": 15,
+        "askWithRule": 20
+      }
+    }
+  ]
+}

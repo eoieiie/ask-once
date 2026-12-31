@@ -1,0 +1,1410 @@
+{
+ "78781004c45381c4aebade557d3294ce91cffcb969ae1b80e53db6d8979f0858": {
+  "at": "2026-12-19T12:53:36.975Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"ttl\"],\"reason\":\"The card uses the technical abbreviation 'ttl' without explaining it, so the person could not tell what the 7 days referred to.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 476,
+    "output": 281
+   }
+  }
+ },
+ "5cbfe1344081cfa06f0392f2dd911bfe876c14ac54a8fe89b0cc8cc95fd71ab3": {
+  "at": "2026-12-19T12:53:39.004Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision was about whether to switch couriers after a price rise, which does not answer whether to pay $8 to redirect a parcel or have the customer collect it.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 598,
+    "output": 174
+   }
+  }
+ },
+ "32535329deb5ed0521a7b12396ebce342358cabb266d3ef741b3e0f55d554b87": {
+  "at": "2026-12-19T12:53:40.527Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"chargebacks\"],\"reason\":\"The card uses the word \\\"chargebacks\\\" without explaining it, so the person did not know what the situation was about and could not judge the options.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 460,
+    "output": 74
+   }
+  }
+ },
+ "5c6ba2104e6b2052a2adda21e2889fa1a8ccd284344e899294d55823965b27da": {
+  "at": "2026-12-19T12:53:42.219Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision is about how long product photos are kept, which does not address how to handle running out of build minutes.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 629,
+    "output": 101
+   }
+  }
+ },
+ "5c3e46a882f0328c0ed69b88eb0c56dcd2559d5e885ff4ae20e09ad5c12e8785": {
+  "at": "2026-12-19T12:53:43.559Z",
+  "reply": {
+   "text": "{\"cause\":\"too_many_options\",\"words\":[],\"reason\":\"The card gave three choices to compare at once, and the person asked for fewer.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 477,
+    "output": 87
+   }
+  }
+ },
+ "fe662350733c817ad2ae844b85f2f520bab26c05e747a288a36be418bd45b7bb": {
+  "at": "2026-12-19T12:53:46.160Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns redirecting a parcel to a new address, which has nothing to do with the free shipping threshold.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns a courier's price rise and whether to switch couriers, not card fees or the free shipping minimum.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns blocking a card after bank-forced refunds, not raising the free shipping minimum over card fees.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 767,
+    "output": 399
+   }
+  }
+ },
+ "15a3ae10761eed4876561bf6019c00939ecb786801d3bd0d785d6fc5c54fcfd8": {
+  "at": "2026-12-19T12:53:47.258Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision is about the free shipping minimum and card fees, which does not answer whether to add a puzzle check to the contact form.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 596,
+    "output": 71
+   }
+  }
+ },
+ "c6a0fb13cd7d90d157c481232956c8932887f285171a00cb96dcefae22f55553": {
+  "at": "2026-12-19T12:53:49.905Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns the free shipping minimum after card fee increases, which does not address reordering coffee filters.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns courier price increases and switching couriers, which does not address reordering coffee filters.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns paying to redirect a customer's parcel, which does not address reordering coffee filters.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 780,
+    "output": 299
+   }
+  }
+ },
+ "2411dc32a217260841468a9e52e3c85f12ab87ce1e19a33ab9ca01e23273a48e": {
+  "at": "2026-12-19T12:53:51.782Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns build minutes running out, not how often the warehouse stock sync runs.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns how to handle broken rows in a product import file, not the stock sync frequency.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 688,
+    "output": 183
+   }
+  }
+ },
+ "629a6daab53efa764fa1d1c1ef01bacfd20c995b0fd9d8078fd467966c334c38": {
+  "at": "2026-12-19T12:53:53.989Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns buying build minutes for CI, not upgrading the search server or its performance cost.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns how to handle broken rows in a product import, which has nothing to do with search latency or server size.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns how often stock syncs with the warehouse, not search performance or server capacity.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 804,
+    "output": 260
+   }
+  }
+ },
+ "899bbb9eb2123cbbc8e5ee0845525e1f599329da02d35fb0e5f2ab98ff20e752": {
+  "at": "2026-12-19T12:53:56.478Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"p95\"],\"reason\":\"The card uses the technical term 'p95' without explaining it, so the person could not tell what the numbers in the options meant.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 492,
+    "output": 315
+   }
+  }
+ },
+ "54ad7a4bc9b1bb5e125ee881a189865b992641fa26c21cebfb05b01810cab0ff": {
+  "at": "2026-12-19T12:53:57.831Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"blast radius\"],\"reason\":\"The keep-current option uses the term \\\"blast radius\\\" without explaining it, so the person did not know what would be affected if the server crashed.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 513,
+    "output": 74
+   }
+  }
+ },
+ "985171f762fb5c364d36674bbb20ed2834ca48b1b41fb052c1e2d3f06025e48d": {
+  "at": "2026-12-19T12:53:59.868Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns paying to redirect a parcel to a new delivery address, which says nothing about how to release the gift card page.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns the free shipping minimum after rising card fees, which does not address how to roll out the gift card page.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns blocking a card after repeated bank-forced refunds, which does not decide how to release the gift card page.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 755,
+    "output": 269
+   }
+  }
+ },
+ "b4b7612772129654349231794b8de45fbf3b542ae3b07f7f95ebff6f72b10995": {
+  "at": "2026-12-19T12:54:01.057Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"canary\"],\"reason\":\"The card uses the word \\\"canary\\\" as a release method without explaining it, so the person did not know what the option meant.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 458,
+    "output": 64
+   }
+  }
+ },
+ "eb3d7dc5cc967234c07435614790d82c3d107f378e5ead79e6437ac369cf6737": {
+  "at": "2026-12-19T12:54:02.927Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"rollback\"],\"reason\":\"The card uses the word \\\"rollback\\\" in the trial option without explaining it, so the person could not tell what happens when errors rise.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 462,
+    "output": 163
+   }
+  }
+ },
+ "e15868c95cd57cdb2699dafc203d81d2ec36cc15e63dde1a1b97675266934f7a": {
+  "at": "2026-12-19T12:54:05.127Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns how to release the gift card page, not packaging or shipping timing for December orders.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns the free shipping minimum after card fees rose, which does not address box design or shipping timing.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns keeping the current courier after a price rise, which does not address which boxes to use or whether to delay shipping.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 761,
+    "output": 306
+   }
+  }
+ },
+ "d92c449a6ae9759ef269fecfcc1fd4e45ecd4836a2beeb55ec179bf01b388823": {
+  "at": "2026-12-19T12:54:08.005Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"partly\",\"why\":\"It is about blocking a card after disputes, but the new case has one chargeback and 30 good orders, a different fact that could change the choice, so Joon must still be asked.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns reordering coffee filters and does not address card disputes or blocking a card.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns the free shipping minimum and does not address card disputes or blocking a card.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 744,
+    "output": 405
+   }
+  }
+ },
+ "3042902451b21e41bcf85ea1de69159529a0dbd2f45467874dbfcf31847ef86a": {
+  "at": "2026-12-19T12:54:10.449Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"chargeback\",\"dispute\"],\"reason\":\"The card uses the terms 'chargeback' and 'dispute' without explaining them, and the person asked for plain words.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 465,
+    "output": 307
+   }
+  }
+ },
+ "8b5c033dc30f07d5b2c27d844d0a94de75ef6f11e51ca818f8a705dc2f24ae4f": {
+  "at": "2026-12-19T12:54:12.767Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It covers the free shipping minimum and card fees, not whether to add paper receipts to orders.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It covers holiday box design and shipping timing, which does not touch whether receipts go in the box.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It covers reordering coffee filters, which has nothing to do with paper receipts.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 753,
+    "output": 284
+   }
+  }
+ },
+ "e9d626ba9908f3e24ef331e72a6bd508e1b9b186f23567d9f2091505572ec402": {
+  "at": "2026-12-19T12:54:15.201Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns the free shipping minimum after card fee increases, not whether to offer free gift wrap.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns adding paper receipts to orders, which does not answer whether gift wrap should stay free.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns how to release the gift card page, which does not address the gift wrap decision.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 758,
+    "output": 308
+   }
+  }
+ },
+ "c4a508ecf11c5253f10498f01ca9e8eda293a915c062015b275f441e577cdb08": {
+  "at": "2026-12-19T12:54:17.271Z",
+  "reply": {
+   "text": "{\"type\":\"object\",\"properties\":{\"cause\":{\"type\":\"string\",\"enum\":[\"missing_context\",\"consequences_hidden\",\"unfamiliar_words\",\"too_many_options\",\"needs_other_window\",\"no_reason\"]},\"words\":{\"type\":\"array\",\"items\":{\"type\":\"string\"}},\"reason\":{\"type\":\"string\"}},\"required\":[\"cause\",\"words\",\"reason\"]}\n\n{\"cause\":\"unfamiliar_words\",\"words\":[\"AOV\"],\"reason\":\"The card uses the abbreviation AOV without explaining that it means average order value, so the person could not understand the main claim.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 470,
+    "output": 184
+   }
+  }
+ },
+ "38ecba792e30b71486b807632688320cfca396541db88d67dc4b19cb530ee425": {
+  "at": "2026-12-19T12:54:18.376Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"AOV\"],\"reason\":\"The card uses the abbreviation AOV, which the person did not know, without explaining that it means average order value.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 472,
+    "output": 63
+   }
+  }
+ },
+ "781808e95ba71e8aef9846d003e00aca860bff00c02b1775d40cc4c076cc8314": {
+  "at": "2026-12-19T12:54:19.956Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision is about releasing a gift card page with a trial rollout, which does not answer whether to update a library for a security fix today.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 576,
+    "output": 71
+   }
+  }
+ },
+ "ba107af42f49f1131e1edbd20bc0400c03422b0664a66724dc4fcd72963596d6": {
+  "at": "2026-12-19T12:54:23.577Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"partly\",\"why\":\"It is a similar cache-lifetime tradeoff, but it covered product photos and a shorter-to-one-day change, while the new question concerns sale prices and a one-hour window, which could change the choice.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It is about reordering coffee filters and does not address cache or price refresh timing.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It is about buying build minutes and does not address how long prices are kept.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 798,
+    "output": 492
+   }
+  }
+ },
+ "ccfa5328d2e416a1a4b79a423596e608e456da68b8a6406cd9b032cc27bba2f6": {
+  "at": "2026-12-19T12:54:26.668Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"partly\",\"why\":\"Past choice to stay was driven by a $90 monthly cost increase, but the new offer is the same price with faster delivery, a new fact that could change the choice.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"This decision concerns the free shipping minimum after card fee changes and does not address courier choice or delivery speed.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"This decision concerns paper receipts in orders and does not address courier choice or delivery speed.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 762,
+    "output": 459
+   }
+  }
+ },
+ "70d934dc718465c4429d7d10fd597e5b061c994ae83f03f57da025c1f0113fc2": {
+  "at": "2026-12-19T12:54:28.731Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns reordering coffee filters, not the ad budget.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns redirecting a customer's parcel, not the ad budget.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns whether to block a card from refunds, not the ad budget.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 763,
+    "output": 234
+   }
+  }
+ },
+ "356e32c415b76d1be79269e94d8aa8c777a405279cb6e0de54957d38da0223dc": {
+  "at": "2026-12-19T12:54:32.265Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"partly\",\"option\":\"one\",\"why\":\"Mina chose a small staged trial over a full release for a different feature, and the discount code rollout adds new facts like a Friday date and possible financial impact that could change the choice.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"The paper receipts decision is about adding a physical item to orders and does not address how to release a tool.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"The gift wrap decision is about whether to keep a feature on based on its cost and order size, and does not address the rollout scope of the discount code tool.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 738,
+    "output": 513
+   }
+  }
+ },
+ "be555dbd9c326e94c28ba27378044b30405511196a2aa67c8a0fb144d2cb0d34": {
+  "at": "2026-12-19T12:54:35.029Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"yes\",\"option\":\"keep\",\"why\":\"The new question asks the same thing about the same card-fee rise, with no new numbers, so the past choice to keep the minimum at $40 still applies.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns courier pricing and switching couriers, which does not answer whether to change the free shipping minimum.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns the ad budget, which does not answer whether to change the free shipping minimum.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 764,
+    "output": 429
+   }
+  }
+ },
+ "e345e7b53e0e35a5f0c87bb403e246b344c5259563c6870ea472c395aaa39925": {
+  "at": "2026-12-19T12:54:38.323Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"yes\",\"option\":\"stay\",\"why\":\"The same 6% rise and the same choice between switching and staying, with the same $90 monthly cost and unchanged delivery times, so the past choice of staying still applies.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns the free shipping minimum and card fees, not whether to change courier.\"},{\"id\":\"d3\",\"verdict\":\"partly\",\"why\":\"It is about the same courier switch, but the new facts differ: the other courier is now a day slower and cheaper, whereas the past decision had same-price, faster delivery, so the person must be asked again.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 776,
+    "output": 556
+   }
+  }
+ },
+ "32421c470bb5d3ddaf67373debac61c0f2d861bb1bcdbc9e2c081004af4b1593": {
+  "at": "2026-12-19T12:54:39.822Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns how long saved results are kept and how fast new product photos appear, not how uploads over 10 MB are handled.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns importing a product file with broken rows, which does not address image upload size limits.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 725,
+    "output": 186
+   }
+  }
+ },
+ "b489d4adb2c03ad103e717707c1d05be07fa94adff6669ef09fb475346934db3": {
+  "at": "2026-12-19T12:54:43.325Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"yes\",\"option\":\"hourly\",\"why\":\"The past decision already chose hourly sync to keep stock at most an hour old, and the new question adds no new numbers or facts that would change that choice.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns build minutes purchasing, not the warehouse stock sync frequency.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns handling broken rows in a product import file, not the stock sync schedule.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 795,
+    "output": 581
+   }
+  }
+ },
+ "75c6368eda88a5e4df6e8e0b20deea0fa5393e33d00330f21f9e07a8653edb34": {
+  "at": "2026-12-19T12:54:45.256Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It decides how to pay for build minutes after they ran out, not how to make the test run faster.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It decides whether to upgrade the search server for slow Monday responses, which does not address the 14-minute test run.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It decides how long saved prices are kept for the holiday sale, which has nothing to do with test run speed.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 825,
+    "output": 281
+   }
+  }
+ },
+ "f236a1b81d40ed2bb6eb342684134572a04484abf44164cafa1d9b766d8a1481": {
+  "at": "2026-12-19T12:54:48.381Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It is about a courier price increase and does not address whether to roll back a slow cart update.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It is about switching couriers for next-day delivery and does not address the cart slowdown or a rollback.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It sets a trial-release policy for the gift card page, which is a different feature and trigger (error rates, not p95 latency), so it does not decide the cart rollback.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 772,
+    "output": 456
+   }
+  }
+ },
+ "f8eba5712b576ce7084085fdad41e552fb66c6cfe6d6c6572783a67418ea08d8": {
+  "at": "2026-12-19T12:54:51.148Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"partly\",\"option\":\"add\",\"why\":\"The past decision covered the contact form, but the newsletter sign-up is a different place with its own spam problem, so the person must still be asked.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns updating a security library, which does not answer whether to add a puzzle check to a sign-up form.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns how often the warehouse stock sync runs, which does not answer the sign-up spam question.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 778,
+    "output": 434
+   }
+  }
+ },
+ "a92f19d950ab330b9f3c43ef3f501d5169ebe058d7f4c79d0bfb041805e6d03d": {
+  "at": "2026-12-19T12:54:52.829Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns paper receipts in orders, not adding dark mode to the product.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns a library security update and says nothing about dark mode or the timing of new features.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns shipping holiday boxes and does not address dark mode or feature timing.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 719,
+    "output": 146
+   }
+  }
+ },
+ "5309e20ca9dc3fcd414db128dd2b72e46a68af834a1a1611683a0a759ba5dcaf": {
+  "at": "2026-12-19T12:54:56.768Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"partly\",\"option\":\"canary\",\"why\":\"It shows Mina preferring a small trial with automatic rollback over a full release, but this is a different page and the trial size and duration differ (10% for two hours versus 5% for one hour), so she should still be asked.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns rolling back a slowd",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 786,
+    "output": 600
+   }
+  }
+ },
+ "a558f678c576904e19894b3446ced27f5a16651ed265106c331bdf75631065a5": {
+  "at": "2026-12-19T12:57:26.759Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"p95\",\"blast radius\"],\"reason\":\"The card uses technical terms like \\\"p95\\\" and \\\"blast radius\\\" without explaining them, so the person could not tell what the options would actually change.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 494,
+    "output": 216
+   }
+  }
+ },
+ "a449c53bacd520cabd6ef45806ca5f4cc06b1128499e38759a78240e99a88e84": {
+  "at": "2026-12-19T12:57:28.538Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns adding a spam check to the contact form, which does not address choosing between couriers.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns moving the search service to a bigger server, which does not address choosing between couriers.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 708,
+    "output": 150
+   }
+  }
+ },
+ "e0879649bed23aef97c0a77f09b301d8a2478003c9d48304ae5d0460ba92b79a": {
+  "at": "2026-12-19T12:57:29.877Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"ttl\"],\"reason\":\"The card uses the technical abbreviation \\\"ttl\\\" without explaining it, so the person did not know what the 7-day setting refers to.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 475,
+    "output": 74
+   }
+  }
+ },
+ "a24bad568f4aae53bf92839fb0807bf5af6f0d0d6475d818848290296618f38e": {
+  "at": "2026-12-19T12:57:31.873Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns how long product photos are kept, which does not address build minutes or how to run builds.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns moving the search server for Monday slowdowns, which does not address build minutes or how to run builds.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 739,
+    "output": 188
+   }
+  }
+ },
+ "a296019232b4708754c944f7363a3caa94f52357525b75b461c4107139458161": {
+  "at": "2026-12-19T12:57:33.769Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It decides whether to switch couriers after a courier price rise, which does not address the free shipping threshold or card fees.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It decides a server upgrade for search speed, which has no bearing on the free shipping minimum or card fees.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 709,
+    "output": 226
+   }
+  }
+ },
+ "c78f4a780f9b3da958822041ee1acbcbed95b8f7eebbe260d8cdd22302fb2ee8": {
+  "at": "2026-12-19T12:57:35.797Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns the free shipping minimum after card fee increases, not whether to pay for a parcel redirect.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns staying with or switching couriers after a price rise, which does not decide a redirect fee or a depot collection.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 684,
+    "output": 241
+   }
+  }
+ },
+ "bd24c7bbbe287bba526404eea60bd285f4790975c0fe071538e325a87c54138d": {
+  "at": "2026-12-19T12:57:37.255Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision concerns the free shipping minimum after card fee increases, which does not answer whether to block a specific card after chargebacks.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 581,
+    "output": 73
+   }
+  }
+ },
+ "b3f86d0eb8efd7f09bcada41ebf673e2d6bb9e1be68d78295e55a7912903dee4": {
+  "at": "2026-12-19T12:57:39.399Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"chargebacks\",\"disputes\"],\"reason\":\"The card uses the terms \\\"chargebacks\\\" and \\\"disputes\\\" without explaining them, so the person could not tell what the choice was about.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 460,
+    "output": 233
+   }
+  }
+ },
+ "70df78e6e56ff6156800d76d4b5b68905dfff49e29ecb3aa95189d0cce87bc6a": {
+  "at": "2026-12-19T12:57:41.931Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"Canary\",\"Rollback\"],\"reason\":\"The card uses the technical terms 'Canary' and 'Rollback' without explaining them, so the person could not tell what the release options meant.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 466,
+    "output": 261
+   }
+  }
+ },
+ "24ec8b1e9c75d055b8d26e1fb3f8b729a1ff29ab9419e4e5a642002d50b52f55": {
+  "at": "2026-12-19T12:57:43.876Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"chargeback\"],\"reason\":\"The card uses the technical term 'chargeback' in its first line without explaining it, and the person said the card was too technical.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 461,
+    "output": 256
+   }
+  }
+ },
+ "70b99f80947f7d5bdd4cfe5ce464b4de3dd4a34416da3336a3aac210fc470d92": {
+  "at": "2026-12-19T12:57:46.265Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"yes\",\"option\":\"keep\",\"why\":\"The new question is the same free-shipping minimum change after the same card fee rise, with no new numbers or facts, so the earlier choice to keep $40 still decides it.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns courier prices and switching couriers, which does not answer whether the free shipping minimum should change.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns search server speed and hosting, which does not relate to the free shipping minimum.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 794,
+    "output": 369
+   }
+  }
+ },
+ "ce2a1e8b8584c2fcffa747df6f2182e402854b1cbd918acd8ef729ca1ba62e29": {
+  "at": "2026-12-19T12:57:48.641Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns courier pricing and does not address whether to roll back a slow cart update.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It covers how to release the gift card page with an automatic rollback on errors, not whether to roll back a slowdown now or fix it by noon.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns the free shipping minimum and card fees, which have nothing to do with the cart update.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 767,
+    "output": 374
+   }
+  }
+ },
+ "6da267ca10e6f10366e55a1409e4e75496315f1755c0478e85a46d4fe5d4d7fb": {
+  "at": "2026-12-19T12:57:51.462Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"partly\",\"why\":\"Mina previously chose to stay with our courier to avoid a price rise, but the new offer adds a new fact (next-day delivery at the same price) that could change that choice, so she must be asked.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"The free shipping minimum decision concerns card fees and order thresholds, not choosing between couriers.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"The search server decision concerns Monday morning search speed, not courier choice or delivery times.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 795,
+    "output": 418
+   }
+  }
+ },
+ "44a43b7e1246cee10c095fc4f64d79eeb75dd5bd0c846d7ee0ba112fb923ab0a": {
+  "at": "2026-12-19T12:57:53.465Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns rolling back a slow cart update, not whether to apply a library security fix today or wait for the weekly update.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns how to release the gift card page, not the timing of a library security update.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 682,
+    "output": 247
+   }
+  }
+ },
+ "630154fe9750c6f5e14c102f3a796c002d4e298db6b5834200fe8417c22eca09": {
+  "at": "2026-12-19T12:57:56.766Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The security library update is unrelated to scheduling dark mode.\"},{\"id\":\"d2\",\"verdict\":\"partly\",\"why\":\"It concerns the gift card page, which the dark mode options depend on, but it only covers how that page is released today, not whether dark mode goes in this month.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"The courier switch has nothing to do with adding dark mode.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 739,
+    "output": 541
+   }
+  }
+ },
+ "b7192267648588310d162ba7317a467f29f296efdb29595643b8022da0e238f2": {
+  "at": "2026-12-19T12:57:59.329Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns switching couriers for faster delivery, which says nothing about adding paper receipts to orders.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns the free shipping minimum after card fee increases, which does not address whether to include paper receipts.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns reordering coffee filters due to stock running out, which is unrelated to paper receipts.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 763,
+    "output": 305
+   }
+  }
+ },
+ "b7991076604ab8c92bc94d1cff997fd3c860eda168de142aed6fb9a1d3cdca9e": {
+  "at": "2026-12-19T12:58:02.484Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"partly\",\"why\":\"It also chose a small trial over an all-at-once release, but it concerns the gift card page, not the discount code tool, so the new rollout facts could change the choice.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns paper receipts in orders and says nothing about how to roll out discount codes.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns speeding up the test run and does not address which discount codes to release first.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 735,
+    "output": 439
+   }
+  }
+ },
+ "58efce750cf9c0167b88112a6372d49b566e0102c4e9e23126a9a64223c28acd": {
+  "at": "2026-12-19T12:58:04.131Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"AOV\"],\"reason\":\"The card uses the abbreviation AOV, which the person did not know, and never spells out that it means average order value.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 478,
+    "output": 175
+   }
+  }
+ },
+ "52f14eafdfe61f40073ffb22fe5ec432c81c830994c6dab0d2521375bd10a1ec": {
+  "at": "2026-12-19T12:58:05.931Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns reordering coffee filters and does not address the ad budget.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns paying to redirect a parcel and does not address the ad budget.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns courier pricing and does not address the ad budget.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 765,
+    "output": 224
+   }
+  }
+ },
+ "ce1289b5a77f9819ca4938778cb110c6f78bef989d89dfdea4501231ded1e759": {
+  "at": "2026-12-19T12:59:51.556Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"ttl\"],\"reason\":\"The card uses the abbreviation \\\"ttl\\\" without explaining it, so the person did not know what the 7-day setting refers to.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 473,
+    "output": 72
+   }
+  }
+ },
+ "42f35f72dbffd59f49a722082e950d3a5627b72442ca395ff757fad8327b320b": {
+  "at": "2026-12-19T12:59:54.053Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision concerns how often the warehouse stock sync runs, not how to handle running out of build minutes.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"The past decision concerns how long product photos are cached, which does not address build minutes or how to run builds.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 725,
+    "output": 284
+   }
+  }
+ },
+ "1627da9329c3dfb0abbe71a59bfc33f22d150ac51d96bfb2aea76d970fc823c8": {
+  "at": "2026-12-19T12:59:57.317Z",
+  "reply": {
+   "text": "{\"cause\":\"too_many_options\",\"words\":[],\"reason\":\"The card gives three options with different trade-offs and never says which one fits the releases-this-week deadline, so the person cannot tell which one matters.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 479,
+    "output": 537
+   }
+  }
+ },
+ "3201ba5bb5021565c1b4b8878dae0e7573a6c234295b179445fac69a9b7df499": {
+  "at": "2026-12-19T12:59:58.897Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision was about whether to switch couriers after a 6% price rise, which does not answer whether to change the free shipping minimum after a card fee increase.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 599,
+    "output": 149
+   }
+  }
+ },
+ "ef444b4a34b4e3c5f541a8ab96636fc68ac100a8b6b21c7de414f756dd8c100b": {
+  "at": "2026-12-19T13:00:01.919Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"chargebacks\",\"disputes\"],\"reason\":\"The card uses the jargon terms 'chargebacks' and 'disputes' without explaining them, so the person could not tell what the problem was.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 464,
+    "output": 409
+   }
+  }
+ },
+ "2b4ffbf06c8648fd587f86891f3840f45f759dd23b200e770610c0234e454191": {
+  "at": "2026-12-19T13:00:04.902Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"p95\",\"blast radius\"],\"reason\":\"The card uses technical terms like 'p95' and 'blast radius' without explaining them, so the person could not tell what the options would change.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 498,
+    "output": 254
+   }
+  }
+ },
+ "32e4e86a2f52fba2d46504d7c64155328eab682e64edab9562bf3b5dcea524d5": {
+  "at": "2026-12-19T13:00:07.685Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"Canary\",\"Rollback\"],\"reason\":\"The card uses release jargon like \\\"Canary\\\" and \\\"Rollback\\\" without explaining them, so the person could not tell what the options meant.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 462,
+    "output": 276
+   }
+  }
+ },
+ "0869e55ad66882fd7bdabbbf41ab1c5609e69c8c1cdaf2c0ecfeda91e015a5ba": {
+  "at": "2026-12-19T13:00:12.316Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"partly\",\"why\":\"It is the same kind of puzzle-check decision, but it covered the contact form, and the newsletter sign-up is a different place with its own spam volume, so the person must still be asked.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns how often the warehouse stock sync runs, which does not answer whether to add a puzzle check to a sign-up form.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns paying to redirect a parcel to a new address, which has nothing to do with spam protection on sign-up forms.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 802,
+    "output": 435
+   }
+  }
+ },
+ "b04a62ceea6387a3cb5d46c6c60bafb2ab12f50e586ef114e875a120111bb918": {
+  "at": "2026-12-19T13:00:14.569Z",
+  "reply": {
+   "text": "{\"type\":\"object\",\"properties\":{\"cause\":{\"type\":\"string\",\"enum\":[\"missing_context\",\"consequences_hidden\",\"unfamiliar_words\",\"too_many_options\",\"needs_other_window\",\"no_reason\"]},\"words\":{\"type\":\"array\",\"items\":{\"type\":\"string\"}},\"reason\":{\"type\":\"string\"}},\"required\":[\"cause\",\"words\",\"reason\"]}\n\nWait, I must answer with JSON only, so here is the object alone:\n\n{\"cause\":\"unfamiliar_words\",\"words\":[\"chargeback\"],\"reason\":\"The card uses the word \\\"chargeback\\\" without explaining it, so the person did not know what the dispute was about.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 461,
+    "output": 206
+   }
+  }
+ },
+ "7e982b646d1c0040056ed4710eac4ad00e3ceb2fa5dd9880273c96856a0953c3": {
+  "at": "2026-12-19T13:00:16.418Z",
+  "reply": {
+   "text": "{\"type\":\"object\",\"properties\":{\"cause\":{\"type\":\"string\",\"enum\":[\"missing_context\",\"consequences_hidden\",\"unfamiliar_words\",\"too_many_options\",\"needs_other_window\",\"no_reason\"]},\"words\":{\"type\":\"array\",\"items\":{\"type\":\"string\"}},\"reason\":{\"type\":\"string\"}},\"required\":[\"cause\",\"words\",\"reason\"]}\n\nWait, I need to output only the JSON object with the actual answer, not the schema. Here it is:\n\n{\"cause\":\"unfamiliar_words\",\"words\":[\"chargeback\"],\"reason\":\"The card used the word 'chargeback' without explaining it, and the person did not know what it meant.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 459,
+    "output": 210
+   }
+  }
+ },
+ "03fc13727c2ffb9db19839356b8c70f8e1d5d758e81ce561dfc756bb525489e9": {
+  "at": "2026-12-19T13:00:20.890Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"partly\",\"why\":\"It is a related rollout choice favoring a small trial, but it concerns a different feature, and the new question has different facts such as a Friday full-release date.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns speeding up the test run and does not address how to release discount codes.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 658,
+    "output": 266
+   }
+  }
+ },
+ "690a7f42ba9b76d021b6fd13eb332dcd020c2a21ca7440f51f414a08b2ec190e": {
+  "at": "2026-12-19T13:00:26.128Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns the free shipping minimum threshold, not whether to offer free gift wrap.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns how to roll out the gift card page, not the gift wrap offer or its cost.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns the rollout scope of the discount code tool, not the gift wrap decision.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 763,
+    "output": 225
+   }
+  }
+ },
+ "8d252ff34cb25df68fc62f3991eb83ead4a1a8536fa4252f884e09dee8ed4922": {
+  "at": "2026-12-19T13:00:29.464Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"AOV\"],\"reason\":\"The card uses the abbreviation AOV (average order value) without explaining it, and the person found the card too technical.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 474,
+    "output": 225
+   }
+  }
+ },
+ "f1eee835155811f6bceb5aa4b4c235fe2edc3a4553858872ccdb73b866bae58a": {
+  "at": "2026-12-19T13:00:32.472Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The courier switch decision concerns delivery speed and cost, not whether to add paper receipts to orders.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"The holiday box design decision concerns shipping December orders in plain boxes and does not address paper receipts.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"The free shipping minimum decision concerns card fees and shipping thresholds, not adding receipts to orders.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 758,
+    "output": 322
+   }
+  }
+ },
+ "2e486f412709483e73188641df5e3d4d018d69a7d4736584048b326ad40f4f03": {
+  "at": "2026-12-19T13:03:27.963Z",
+  "reply": {
+   "text": "{\"type\":\"object\",\"properties\":{\"cause\":{\"type\":\"string\",\"enum\":[\"missing_context\",\"consequences_hidden\",\"unfamiliar_words\",\"too_many_options\",\"needs_other_window\",\"no_reason\"]},\"words\":{\"type\":\"array\",\"items\":{\"type\":\"string\"}},\"reason\":{\"type\":\"string\"}},\"required\":[\"cause\",\"words\",\"reason\"]}\n\n{\"cause\":\"unfamiliar_words\",\"words\":[\"chargeback\"],\"reason\":\"The card uses the word \\\"chargeback\\\" without explaining that it means a customer reversed a payment with their bank, which the person did not know.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 458,
+    "output": 191
+   }
+  }
+ },
+ "bd7eb22abb96929ff07818e8ef9d03a7c166ebd643cd7a706495c2ab679d620b": {
+  "at": "2026-12-19T13:03:29.282Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"That past decision is about blocking a card after forced refunds, which does not answer whether to change the free shipping minimum after a card fee increase.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 592,
+    "output": 74
+   }
+  }
+ },
+ "bceea6b6ccc50b309c603f0bef6b5c7bda421201eb2dc337ad577b985cb36009": {
+  "at": "2026-12-19T13:03:31.825Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"p95\",\"blast radius\"],\"reason\":\"The card uses the technical terms \\\"p95\\\" and \\\"blast radius\\\" without explaining them, so the person could not tell what the speed numbers or the crash risk meant.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 490,
+    "output": 325
+   }
+  }
+ },
+ "5bf5f8f62ef0674b700c41b9e64144e46e2ec0062c5cdff500024b0d91f12af7": {
+  "at": "2026-12-19T13:03:33.732Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns raising the free shipping minimum after card fees rose, not whether to switch couriers after a price increase.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns moving a search server to a bigger plan, which does not answer the courier switch question.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 706,
+    "output": 199
+   }
+  }
+ },
+ "019f1520e8fb35caebc3ca10cfbb8b307b40bcc1871fc3f37b091870705a2736": {
+  "at": "2026-12-19T13:03:35.137Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision concerns moving the search server to a bigger machine for Monday morning latency, which does not address build minutes or how to handle running out of them.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 632,
+    "output": 114
+   }
+  }
+ },
+ "7ce1db93929a43fabef19a56caa88aa81c05e36dff532bfcafacb9005350253f": {
+  "at": "2026-12-19T13:03:36.459Z",
+  "reply": {
+   "text": "{\"cause\":\"too_many_options\",\"words\":[],\"reason\":\"The card gives three options with different costs and trade-offs, and the person found it hard to pick one because there were too many choices to weigh.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 478,
+    "output": 64
+   }
+  }
+ },
+ "f2994cb56fe7af82f7e888b25c686d7741eab803f18192da95030090c38caa9d": {
+  "at": "2026-12-19T13:03:38.724Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"This past decision is about buying build minutes, which does not address how long product photos are cached.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"This past decision is about reordering coffee filters, which does not address the product photo cache duration.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 680,
+    "output": 160
+   }
+  }
+ },
+ "13975be17e970b06fd416a2130815e032251ba4fe7ede51bd92ec0be58b61a6f": {
+  "at": "2026-12-19T13:03:40.546Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"ttl\"],\"reason\":\"The card uses the technical term \\\"ttl\\\" without explaining it, so the person could not tell what the 7-day setting actually does.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 480,
+    "output": 234
+   }
+  }
+ },
+ "9069bc6bdf52e069d1663cb47e5aa66f46ac5a8238c1dc722a770adc99917da3": {
+  "at": "2026-12-19T13:03:42.851Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"Canary\"],\"reason\":\"The card uses the word \\\"Canary\\\" for an option without explaining it, and the person asked what it means.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 460,
+    "output": 173
+   }
+  }
+ },
+ "00583c1c6bde7e998230448699efd9b56b7c9b6b9c652541fd0ae5507bb58680": {
+  "at": "2026-12-19T13:03:44.279Z",
+  "reply": {
+   "text": "{\"cause\":\"unfamiliar_words\",\"words\":[\"rollback\"],\"reason\":\"The card uses the word \\\"rollback\\\" without explaining that it means undoing the release and returning the page to its previous version.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 460,
+    "output": 129
+   }
+  }
+ },
+ "6b4dc6da2005516f1a7c7f2e5a75c8618c00f256bb99c5f394f9ea94a77c34cf": {
+  "at": "2026-12-19T13:03:47.123Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It decides how to pay for build minutes after they ran out, not how to make the 14-minute test run faster.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It decides a server upgrade for slow search queries and says nothing about the speed of the test run.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It decides how often the warehouse stock sync runs and does not address test run duration.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 808,
+    "output": 402
+   }
+  }
+ },
+ "21a8aad0fdeaeea093353b2fc619a68e08b733424579390ad59042f89e94d20e": {
+  "at": "2026-12-19T13:03:50.048Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"yes\",\"option\":\"stay\",\"why\":\"The past decision answers the same courier-switch question with the same trade-off of $90 a month against unchanged delivery times, so the new question adds no fact that would change the choice.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns the free shipping minimum after card fee changes, which does not answer whether to switch couriers.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns redirecting a parcel for a customer, which does not answer whether to switch couriers.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 778,
+    "output": 385
+   }
+  }
+ },
+ "861cc129f85eca7384f23959ded26fa1b693c985c06bd0000bb6cef6a86d1a43": {
+  "at": "2026-12-19T13:03:53.539Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns shipping holiday boxes in plain packaging and does not address whether to add dark mode this month.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It covers how to release the gift card page, not whether dark mode goes in this month or next quarter.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns a puzzle check on newsletter sign-ups and says nothing about dark mode timing.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 763,
+    "output": 328
+   }
+  }
+ },
+ "db9522afca1e1abe279e3a907b2e85c701c0b3bb34d6a4aa5815df355be965df": {
+  "at": "2026-12-19T13:03:56.641Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"partly\",\"why\":\"It is a similar trade-off about how long saved data is kept, but the cached item, the durations and the scope are different, so Mina still needs to be asked.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns the ad budget and does not address how long prices are kept.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns reordering coffee filters and does not address how long prices are kept.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 800,
+    "output": 470
+   }
+  }
+ },
+ "a92dca6ed92b06b668a9ab04b795bba3904d4a3dc072b9ac7973467427c2e339": {
+  "at": "2026-12-19T13:03:59.947Z",
+  "reply": {
+   "text": "```json\n{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"partly\",\"why\":\"It is the same kind of decision about blocking a card after disputes, but the new case has one chargeback instead of two forced refunds and adds 30 good orders, which could change the choice, so Joon must still be asked.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns whether to keep free gift wrap on, which does not answer whether to block a card over disputes.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns whether to add paper receipts to orders, which does not address card blocking or disputes.\"}]}\n```",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 732,
+    "output": 375
+   }
+  }
+ },
+ "61865892cb42e8b4b872bb6bd23058ae2b2db88f0a2d1b202688e78958ee1aa3": {
+  "at": "2026-12-19T13:05:13.798Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision is about build minutes running out and buying more, which does not address the photo cache TTL question at all.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 594,
+    "output": 64
+   }
+  }
+ },
+ "be1f56aa625fc4bea797ca7050b5da46e2ebe4055353c193dd65e75e070988a5": {
+  "at": "2026-12-19T13:05:16.457Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision was about the free shipping minimum after card fee increases, not about switching couriers or the courier price rise.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 596,
+    "output": 121
+   }
+  }
+ },
+ "9b8614505356bc5c3fc7dff8b7a85f3812a7082e90fe435824ddd7faa80a92f7": {
+  "at": "2026-12-19T13:05:19.975Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns the free shipping minimum and card fees, not reordering coffee filters.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns courier pricing and delivery, not reordering coffee filters.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns blocking a card after bank-forced refunds, not reordering coffee filters.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 762,
+    "output": 231
+   }
+  }
+ },
+ "9c6c3a0361c5acb2efe00945f667dd2af7da29383c747499701e847c1f34dd1d": {
+  "at": "2026-12-19T13:05:23.434Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns free shipping minimums after card fee increases, which does not answer whether to pay a redirect fee.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns reordering coffee filters before they sell out, which has nothing to do with redirecting a parcel.\"},{\"id\":\"d3\",\"verdict\":\"partly\",\"why\":\"It concerns courier pricing, which is related to the $8 redirect fee, but the redirect cost is a new fact that could change the choice.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 770,
+    "output": 523
+   }
+  }
+ },
+ "5338ee38a3999cef0bf4c75df949379b49b95258ac7b5021b447ed981df98335": {
+  "at": "2026-12-19T13:05:27.501Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"partly\",\"why\":\"It shows Mina's preference for a small trial over a full release, but it covers the gift card page, not the discount code tool, so the new question needs its own answer.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 578,
+    "output": 367
+   }
+  }
+ },
+ "e725c212332ec8032375e2e7e2e5a9521d0230cf799230214ce5ece3ecda6aac": {
+  "at": "2026-12-19T13:05:30.921Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It decides how holiday orders are boxed and says nothing about paper receipts.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns the free shipping minimum and card fees, not receipts or packing.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns the ad budget and does not address whether to include paper receipts.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 747,
+    "output": 304
+   }
+  }
+ },
+ "aa591fa447d8d2c4812fbc5d4e7c65dc2027b4186d6df7b05f67ffe46a66e63d": {
+  "at": "2026-12-19T13:05:34.156Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"partly\",\"why\":\"The past choice was to stay with the current courier at a 6% price rise, but the other courier now offers next-day delivery at the same price, a new fact that could change the choice.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"This past decision was about the free shipping minimum after card fee increases, which does not address courier choice or delivery speed.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"This past decision was about the ad budget and does not answer whether to switch couriers.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 765,
+    "output": 469
+   }
+  }
+ },
+ "181c557957d7a001f4a3c11adc986f26e84946ae73327df4cb7dd34cf73e6a5f": {
+  "at": "2026-12-19T13:05:37.005Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"partly\",\"why\":\"It is the same kind of block-a-card decision, but the new case has one chargeback and 30 good orders instead of two bank-forced refunds, so the person must still be asked.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns paper receipts in orders and does not address whether to block a card.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns reordering coffee filters and does not address card disputes or blocking a card.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 735,
+    "output": 366
+   }
+  }
+ },
+ "25fe18352a6b3006eba4f71631c2b1f5aded909ddcef6305970a40fb04d5b034": {
+  "at": "2026-12-19T13:07:11.310Z",
+  "reply": {
+   "text": "{\"type\":\"object\",\"properties\":{\"cause\":{\"type\":\"string\",\"enum\":[\"missing_context\",\"consequences_hidden\",\"unfamiliar_words\",\"too_many_options\",\"needs_other_window\",\"no_reason\"]},\"words\":{\"type\":\"array\",\"items\":{\"type\":\"string\"}},\"reason\":{\"type\":\"string\"}},\"required\":[\"cause\",\"words\",\"reason\"]}\n\nWait, I need to output JSON only, without code fences. Here is the corrected answer:\n\n{\"cause\":\"too_many_options\",\"words\":[],\"reason\":\"The card offers five separate choices, and the person asked for fewer options, so the number of choices was the main obstacle.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 481,
+    "output": 205
+   }
+  }
+ },
+ "6102a8f9d556bde47f3c4b6ffa2c4d2cb74ff3b94e3d34bfd4b9edfefdd1bb46": {
+  "at": "2026-12-19T13:07:13.407Z",
+  "reply": {
+   "text": "{\"cause\":\"too_many_options\",\"words\":[],\"reason\":\"The card gives four options with different outcomes and no recommendation, so the person could not tell which one mattered and asked to narrow it to two.\"}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 483,
+    "output": 264
+   }
+  }
+ },
+ "3f8ac2ad887402bc4dc4f12d8d49c0dd0a842fb06ae3b8beb2b7a010dee2ede7": {
+  "at": "2026-12-19T13:07:15.811Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns paying to redirect a single parcel for a customer, not choosing between couriers on price and delivery time.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns spam protection on a contact form and does not address courier pricing or delivery choices.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 691,
+    "output": 115
+   }
+  }
+ },
+ "8ad43863d1e83d01fdb9b134703df5359bc43b4861489cfa261bcdb9938692b8": {
+  "at": "2026-12-19T13:07:18.162Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns buying build minutes for CI, which does not address search latency or whether to upgrade the search server.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns how long product photo results are cached, which does not decide whether to move search to a bigger server.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 726,
+    "output": 238
+   }
+  }
+ },
+ "e1cec3ff6ae1dc7609c8eccd12d18d691489143138d71ad7ec3928ba3c074ce4": {
+  "at": "2026-12-19T13:07:19.705Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision was about build minutes running out, which is a different resource and problem from the warehouse stock sync frequency.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 599,
+    "output": 67
+   }
+  }
+ },
+ "e7e8f7328b7e51b85f6592fc66b0a355206e7aa1c871063001828503c8857090": {
+  "at": "2026-12-19T13:07:21.920Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The shipping minimum decision concerns free shipping thresholds and card fees, not whether to offer free gift wrap.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"The gift card page release decision concerns how to roll out a page, not whether to keep gift wrap on.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 681,
+    "output": 194
+   }
+  }
+ },
+ "323eca7bdab3e9df3690048109f27822fa5a21063de70da9d25c8e584613793c": {
+  "at": "2026-12-19T13:07:25.071Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns how to release the gift card page and does not address box design or shipping timing.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns the free shipping minimum after card fee increases, not holiday boxes or a three-day delay.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns whether to keep free gift wrap on, which does not decide between plain boxes now and holiday boxes after a wait.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 762,
+    "output": 337
+   }
+  }
+ },
+ "23e1ff3be5b6ff710cd568fd2e3a46355a26a2b542075112ba19727b3cb77bf3": {
+  "at": "2026-12-19T13:07:27.772Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It decides whether to apply a library security fix today, which says nothing about when to add dark mode.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It decides how to ship holiday boxes, which is unrelated to the timing of the dark mode feature.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It decides how to release the gift card page, and although the dark mode option mentions that page, it does not settle when dark mode should be added.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 729,
+    "output": 390
+   }
+  }
+ },
+ "c46b7817a4f2ccdb5eff8c47fdd70654dde64121e2e081711698e8f5ee2c0800": {
+  "at": "2026-12-19T13:07:32.130Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"yes\",\"option\":\"hourly\",\"why",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 819,
+    "output": 600
+   }
+  }
+ },
+ "d24c460ff6dc2cfedf74bc355fb9209bc788ed433bbcd634efd32a6aee373793": {
+  "at": "2026-12-19T13:07:33.895Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision concerns how long saved product photo results are kept, while the new question is about upload size limits for large files.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 636,
+    "output": 123
+   }
+  }
+ },
+ "6ace62e97cca998b3cb7fd96cd8a79410771704dd2f159297f9219ea95326cd1": {
+  "at": "2026-12-19T13:07:37.932Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"partly\",\"why\":\"Mina chose a small, reversible trial over releasing to everyone, which points toward the same caution, but the discount code tool is a different feature with new facts such as the Friday date, so she should still be asked.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns speeding up the test run and does not address which codes the discount tool should start on.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns whether to keep free gift wrap on and does not address the rollout scope of the discount code tool.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 741,
+    "output": 508
+   }
+  }
+ },
+ "252b31523ff602d72b01058d75f7c62cb73a511ac4102e4d7f40dc9486bf1fc7": {
+  "at": "2026-12-19T13:08:49.613Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It is about blocking a card after bank-forced refunds, which does not address reordering coffee filters.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It is about how often stock syncs with the warehouse, which does not decide whether to reorder filters.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It is about how long product photos are kept, which has nothing to do with buying coffee filters.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 797,
+    "output": 282
+   }
+  }
+ },
+ "b85c3ab66f15b1cd3fd2117c4f34c643cead0798bef1a1efc5dc4104e7f5dce5": {
+  "at": "2026-12-19T13:08:51.807Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision concerns reordering coffee filters, which does not answer whether to pay to redirect a parcel.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 602,
+    "output": 127
+   }
+  }
+ },
+ "afaf943944d5ca137a992af68dcb2a69d4b78d08e165f7688ce30fdb811e2ae1": {
+  "at": "2026-12-19T13:08:54.596Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"Buying build minutes is about CI capacity, not whether to upgrade the search server.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"Hourly stock sync is about data freshness and sync frequency, not search server size or Monday latency.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"Photo cache retention concerns how long results are kept and when new photos appear, not search server performance or cost.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 822,
+    "output": 311
+   }
+  }
+ },
+ "82c08fc1780c1a4d39aedeca2be424c0ac73136805e2682f1e2579cfdbc7ec1f": {
+  "at": "2026-12-19T13:08:59.838Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns redirecting a parcel to a new address for a customer, not choosing between couriers based on price and delivery time.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns reordering coffee filters before they run out, which does not address the courier price increase or the switch decision.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns adding a spam check to the contact form, which has no bearing on the courier choice.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 777,
+    "output": 288
+   }
+  }
+ },
+ "94bf6da5d95ceda8fa24b35cd0b7b38b449632395bbd88d887b97169418efdc5": {
+  "at": "2026-12-19T13:09:03.163Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns redirecting a parcel to a new address, which does not address the free shipping threshold.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns reordering coffee filters to avoid a stockout, which has nothing to do with the shipping threshold or card fees.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns whether to switch couriers after a courier price rise, not whether to change the free shipping minimum after card fees rose.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 778,
+    "output": 477
+   }
+  }
+ },
+ "aeb0b6b9352341f4e708c10c9145adc10894c174e8572bbba911bfb9daf1adc7": {
+  "at": "2026-12-19T13:09:07.342Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns the free shipping minimum after card fee increases, not whether to add paper receipts to orders.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns reordering coffee filters before they sell out, which does not address receipts.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns courier price increases and switching couriers, which does not address receipts.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 754,
+    "output": 252
+   }
+  }
+ },
+ "d5934786332cc903d989f88c0d0be97703178dd9deb006f98576d604950f1a6a": {
+  "at": "2026-12-19T13:09:10.848Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It is about reordering coffee filters, which does not touch the ad budget decision.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It is about paying to redirect a parcel, which does not relate to the ad budget.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It is about the free shipping minimum after card fees rose, which does not answer whether to keep or cut the ad spend.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 769,
+    "output": 270
+   }
+  }
+ },
+ "5c1654e212412dc9cdde9c7c6f652c17a7e300b89334bceb9d087fa6c1fa20dc": {
+  "at": "2026-12-19T13:10:08.811Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns redirecting a customer parcel to a new address, which does not address whether to reorder coffee filters.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns how often the warehouse stock sync runs, which does not address the coffee filter reorder decision.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns search server capacity on Monday mornings, which does not address the coffee filter reorder decision.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 818,
+    "output": 302
+   }
+  }
+ },
+ "b35024c75dbe9b2849b7f11e4750eb3480b1e8c71eb3d017b1cda10fab375360": {
+  "at": "2026-12-19T13:10:11.261Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns paying to redirect a parcel to a new address, which says nothing about the free shipping minimum.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns reordering coffee filters before they sell out, which does not address shipping thresholds or card fees.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns moving search to a bigger server to speed up slow Monday responses, which is unrelated to the shipping minimum.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 806,
+    "output": 305
+   }
+  }
+ },
+ "19fbc22ba12362771a3f738aec672fabe576116a58645c8996e7a02dffe0a203": {
+  "at": "2026-12-19T13:10:13.433Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It covers redirecting a parcel for a customer, which does not address whether to switch couriers.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It covers reordering coffee filters, which has nothing to do with choosing a courier.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It covers the free shipping minimum after card fee rises, which does not decide between staying with or switching couriers.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 775,
+    "output": 336
+   }
+  }
+ },
+ "e9f11564a72d97665727a734a1907947f9707b4a6557555353dbe539427b719c": {
+  "at": "2026-12-19T13:10:15.629Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns build minutes running out, which has nothing to do with how long product photos are cached.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It sets the stock sync frequency with the warehouse, which is a different system and does not decide the photo cache lifetime.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns reordering coffee filters and does not address photo caching or its duration.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 776,
+    "output": 327
+   }
+  }
+ },
+ "5f452a6b7162636b4236f314ae271d4ed14a3a704180fcdbf00745895ed432bb": {
+  "at": "2026-12-19T13:10:20.207Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"partly\",\"why\":\"Mina chose a small trial over a full release for a different feature, and the new discount-code question involves different codes and a Friday timing that could change the choice.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns speeding up the test run and does not address how to roll out discount codes.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns whether to apply a library security update today and does not address discount code rollout.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 727,
+    "output": 488
+   }
+  }
+ },
+ "709d07beb7ed2af61b2e3d9840b73c314647fda89e1444a939f0f33ea99693db": {
+  "at": "2026-12-19T13:11:53.119Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns how often stock sync runs with the warehouse, which does not address search speed or server size.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns how long product photos are kept before refresh, which does not address search latency or the server choice.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 744,
+    "output": 209
+   }
+  }
+ },
+ "04b769a15d480a623b38442215a9a797988018aa15865867f2c3eec573f5a6b7": {
+  "at": "2026-12-19T13:11:55.884Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns paying to redirect a customer parcel, which does not address whether to reorder coffee filters.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns blocking a card after bank-forced refunds, which has nothing to do with reordering filters.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns how often stock syncs with the warehouse, which does not decide whether to reorder 200 filters now.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 783,
+    "output": 309
+   }
+  }
+ },
+ "eccb65bc614b2508835a1985e450d1013facc93fc2c5c525bd2512bfac282d1d": {
+  "at": "2026-12-19T13:11:58.849Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns redirecting one customer's parcel to a new address, not choosing between couriers or dealing with a price rise.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns reordering coffee filters before they run out, which has nothing to do with the courier choice.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns moving search to a bigger server to speed up Monday mornings, which does not address courier pricing or delivery.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 799,
+    "output": 282
+   }
+  }
+ },
+ "13f1310ba3c11d1f9275878690d8cab02f7e27f3c56f0c456029de291768ea6c": {
+  "at": "2026-12-19T13:12:01.812Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns how often the stock sync runs, not how to pay for or schedule build minutes.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns how long saved product photo results are kept, which has nothing to do with build minutes.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns how to handle broken rows in a product import file, not build minutes.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 814,
+    "output": 270
+   }
+  }
+ },
+ "3db361883f428a79346ab2fd6ff620aa02fff59974b8c228c33d119e3eab5d23": {
+  "at": "2026-12-19T13:12:07.974Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns switching couriers for faster delivery, which does not address whether to add paper receipts to orders.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns the free shipping minimum after card fee increases, which does not address paper receipts.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns the ad budget and orders from ads, which does not address paper receipts in the box.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 757,
+    "output": 280
+   }
+  }
+ },
+ "009e1fd96e82dabaab6d55ea4b543b639a5cf3125381bd73c73b5fcc988b7821": {
+  "at": "2026-12-19T13:12:14.065Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It decides whether to add paper receipts to orders, which says nothing about adding dark mode this month or next quarter.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It decides how to release the gift card page as a trial, which does not settle when or whether to build dark mode.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It decides a spam puzzle check on the newsletter sign-up, which does not answer the dark mode timing question.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 759,
+    "output": 327
+   }
+  }
+ },
+ "5b0f8804bf3e05f5c138b1c6c06fb6924ff23ab02994b658e739620f27e565c7": {
+  "at": "2026-12-19T13:13:41.250Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision is about how often a stock sync runs, which does not answer whether to switch couriers.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 606,
+    "output": 61
+   }
+  }
+ },
+ "c4d57a8f1b197e1d7f13ff1888a7111c71c9d93d2956df16e660ff59c96023ec": {
+  "at": "2026-12-19T13:13:43.616Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision was about whether to keep or switch couriers after a price rise, which says nothing about reordering coffee filters.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"The past decision was about how often to run the warehouse stock sync, which does not answer whether to reorder coffee filters now.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 697,
+    "output": 235
+   }
+  }
+ },
+ "a0521c21a19819385a103e3e652b50752da1792810241f6694d6b9e5fde157cf": {
+  "at": "2026-12-19T13:13:45.578Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns reordering coffee filters, not whether to pay to redirect a parcel.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns staying with or switching couriers over a price rise, not paying a redirect fee or having the customer collect.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 684,
+    "output": 207
+   }
+  }
+ },
+ "23161f8c3e6109356b75d0a763d4d3d2e7d2fac890ce009992bf99c3afff011e": {
+  "at": "2026-12-19T13:13:51.648Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It decides how often warehouse stock syncs, not how long product photos are cached, so it does not answer the photo TTL question.\"},{\"verdict\":\"no\",\"id\":\"d2\",\"why\":\"It is about reordering coffee filters and says nothing about photo caching or TTL.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 698,
+    "output": 390
+   }
+  }
+ },
+ "190fc0b3aed13c2301352f073a0ca95986f6f1e1b8700aabd236229e1c85bdc8": {
+  "at": "2026-12-19T13:13:55.595Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It concerns importing product file rows with errors, which says nothing about search server speed or upgrades.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns how often the warehouse stock sync runs, which does not answer whether to upgrade the search server.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns how long product photo results are kept before refresh, a different system and trade-off from search server capacity.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 833,
+    "output": 320
+   }
+  }
+ },
+ "5a734ae79bcc20e7bb126257122a64195e7a5524ebf7fdfaaeb50e6be25361d4": {
+  "at": "2026-12-19T13:14:02.266Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"It decides how to release the gift card page, not whether to add dark mode this month.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It decides a courier switch and says nothing about dark mode or its timing.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It decides how to handle build minutes running out, which is unrelated to dark mode.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 748,
+    "output": 309
+   }
+  }
+ },
+ "8e3f53d5a824b4e01bc6b917f8cfcf93200a11834a88884e4d84af30901bb112": {
+  "at": "2026-12-19T13:14:07.178Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"yes\",\"option\":\"keep\",\"why\":\"The same card-fee rise and the same $40-to-$45 minimum question were already decided in favor of keeping $40, and the new question adds no new facts.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"It concerns courier prices and switching couriers, which the new shipping-minimum question does not address.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"It concerns how long saved prices are kept for the holiday sale, which has nothing to do with the free shipping minimum.\"}]}",
+   "model": "claude-haiku-5-5",
+   "usage": {
+    "input": 797,
+    "output": 422
+   }
+  }
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "6d364bc756a39cafff2e9a5a8cfab6c78aea2bd308180478cba11b9ebac8ed11": {
+  "at": "2026-12-29T08:22:59.504Z",
+  "reply": {
+   "text": "{\n  \"decision\": \"Reorder 200 coffee filters\",\n  \"decidedBy\": \"Mina\",\n  \"reason\": \"The card followed the rule to avoid technical jargon like ttl and explained the reorder clearly.\",\n  \"keptIn\": \"Meko (local)\",\n  \"explanation\": \"Filters sell out fast and are in many orders. Mina agreed to reorder them right away. The store agent recommended this exact choice. The decision is now saved in team memory.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 357,
+    "output": 107
+   }
+  }
+ },
+ "fac586c7bcd33ca3a3fafecc2473baba61df0c5965166169850a0eb298ab71c2": {
+  "at": "2026-12-29T08:23:03.868Z",
+  "reply": {
+   "text": "{\n  \"decision\": \"Small trial at 10% for two hours\",\n  \"decidedBy\": \"Mina\",\n  \"reason\": \"The card was rewritten because it originally contained words Mina did not know, such as canary and rollback.\",\n  \"keptIn\": \"Meko (local)\",\n  \"explanation\": \"Release agent asked Mina to pick how to release the gift card page. The card was held back for using technical jargon. The agent rewrote it to be plain and simple. Mina then chose the small trial option.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 618,
+    "output": 118
+   }
+  }
+ },
+ "dc2702517ef8039781ad963c06bf5e81b6fd10c14a4bbd6f90f0f23a0822ab89": {
+  "at": "2026-12-29T08:23:09.195Z",
+  "reply": {
+   "text": "{\n  \"decision\": \"Stay with ours\",\n  \"decidedBy\": \"Mina\",\n  \"reason\": \"The card followed Mina's rule to avoid technical jargon like ttl and combined duplicate questions from two agents into one view.\",\n  \"keptIn\": \"Meko (local)\",\n  \"explanation\": \"Mina decided to stay with our current courier after two agents asked about a price hike. The card looked clean because it combined both requests and avoided confusing jargon. Mina chose the recommended option because late parcels were a major complaint last year. This choice was saved in our team memory for future searches.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 370,
+    "output": 131
+   }
+  }
+ },
+ "490414a5c2b9c5b5d09889d281ec046bcc63957d4992ae68fac8bde16936f583": {
+  "at": "2026-12-29T08:23:12.880Z",
+  "reply": {
+   "text": "{\n  \"decision\": \"Stay with ours\",\n  \"decidedBy\": \"Mina\",\n  \"reason\": \"Checked against team memory before asking.\",\n  \"keptIn\": \"team memory\",\n  \"explanation\": \"The agent did not ask Mina because the team had already decided this. We checked the team memory and found the previous choice. It was recorded on Dec 21. So we just went with staying with our current courier.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 339,
+    "output": 98
+   }
+  }
+ },
+ "2e1c3477ce5fec26903a5e0045a1f84f75ceda715cbce2be18e80dfdd3baff55": {
+  "at": "2026-12-29T08:23:17.233Z",
+  "reply": {
+   "text": "{\n  \"decision\": \"Buy 1,000 minutes\",\n  \"decidedBy\": \"Joon\",\n  \"reason\": \"The first draft was rewritten to follow the rule of offering at most two options.\",\n  \"keptIn\": \"Meko (local)\",\n  \"explanation\": \"Release minutes ran out twice this week. Joon chose to buy 1,000 more minutes because current releases cannot wait. The draft card was rewritten to obey the rule of having at most two options. The final decision is stored in local team memory.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 465,
+    "output": 121
+   }
+  }
+ }
+}

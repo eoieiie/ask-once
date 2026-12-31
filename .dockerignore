@@ -1,0 +1,9 @@
+.git
+.ask-once
+.meko-bin
+.meko-data
+.secrets
+docs/shots
+node_modules
+playwright-report
+test-results

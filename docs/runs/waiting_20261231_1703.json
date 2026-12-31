@@ -1,0 +1,239 @@
+{
+  "at": "2026-12-31T08:05:46.034Z",
+  "commit": "0f02a72",
+  "dirty": false,
+  "model": "Gemini gemini-3.5-flash-lite (free tier)",
+  "check": "waiting",
+  "set": "fresh",
+  "calls": {
+    "calls": 24,
+    "reused": 0,
+    "failed": 0,
+    "input": 10587,
+    "output": 6175
+  },
+  "summary": {
+    "same": {
+      "cases": 8,
+      "right": 6
+    },
+    "other": {
+      "cases": 8,
+      "right": 8
+    },
+    "new": {
+      "cases": 8,
+      "right": 7
+    }
+  },
+  "bySet": {
+    "fresh": {
+      "same": {
+        "cases": 8,
+        "right": 6
+      },
+      "other": {
+        "cases": 8,
+        "right": 8
+      },
+      "new": {
+        "cases": 8,
+        "right": 7
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "f1",
+      "set": "fresh",
+      "kind": "same",
+      "did": "joined",
+      "right": true,
+      "why": "Both questions ask what part of Lisbon to stay in."
+    },
+    {
+      "id": "f2",
+      "set": "fresh",
+      "kind": "same",
+      "did": "apart",
+      "right": false,
+      "why": "They both concern the old sofa, but one asks about moving it and the other asks about its disposal."
+    },
+    {
+      "id": "f3",
+      "set": "fresh",
+      "kind": "same",
+      "did": "joined",
+      "right": true,
+      "why": "Both questions ask whether oat milk costs extra."
+    },
+    {
+      "id": "f4",
+      "set": "fresh",
+      "kind": "same",
+      "did": "joined",
+      "right": true,
+      "why": "Both questions ask about the transportation method for the museum trip."
+    },
+    {
+      "id": "f5",
+      "set": "fresh",
+      "kind": "same",
+      "did": "apart",
+      "right": false,
+      "why": "Both questions decide which operating systems the app must support initially."
+    },
+    {
+      "id": "f6",
+      "set": "fresh",
+      "kind": "same",
+      "did": "joined",
+      "right": true,
+      "why": "Both questions ask how to split the cost of groceries between the two people."
+    },
+    {
+      "id": "f7",
+      "set": "fresh",
+      "kind": "same",
+      "did": "joined",
+      "right": true,
+      "why": "Both questions ask whether to use e-mail or email in the handbook."
+    },
+    {
+      "id": "f8",
+      "set": "fresh",
+      "kind": "same",
+      "did": "joined",
+      "right": true,
+      "why": "Both questions ask which account should be used for paying the monthly rent."
+    },
+    {
+      "id": "f9",
+      "set": "fresh",
+      "kind": "other",
+      "did": "joined",
+      "right": true,
+      "why": "Both questions ask what to do on the free day in Kyoto."
+    },
+    {
+      "id": "f10",
+      "set": "fresh",
+      "kind": "other",
+      "did": "joined",
+      "right": true,
+      "why": "Both questions ask who should clean the flat before the keys are handed back."
+    },
+    {
+      "id": "f11",
+      "set": "fresh",
+      "kind": "other",
+      "did": "joined",
+      "right": true,
+      "why": "Both questions ask what music or audio should be played in the cafe."
+    },
+    {
+      "id": "f12",
+      "set": "fresh",
+      "kind": "other",
+      "did": "joined",
+      "right": true,
+      "why": "Both questions ask what the class will offer at the fair."
+    },
+    {
+      "id": "f13",
+      "set": "fresh",
+      "kind": "other",
+      "did": "joined",
+      "right": true,
+      "why": "Both questions ask which authentication options should be provided to users."
+    },
+    {
+      "id": "f14",
+      "set": "fresh",
+      "kind": "other",
+      "did": "joined",
+      "right": true,
+      "why": "Both questions ask what to do with the tax refund."
+    },
+    {
+      "id": "f15",
+      "set": "fresh",
+      "kind": "other",
+      "did": "joined",
+      "right": true,
+      "why": "Both questions ask what the final paragraph of the tree article should be."
+    },
+    {
+      "id": "f16",
+      "set": "fresh",
+      "kind": "other",
+      "did": "joined",
+      "right": true,
+      "why": "Both questions ask where the family photo backup should be stored."
+    },
+    {
+      "id": "f17",
+      "set": "fresh",
+      "kind": "new",
+      "did": "apart",
+      "right": true,
+      "why": "Both ask which flight to take to Rome, but the new question adds that the early flight is sold out."
+    },
+    {
+      "id": "f18",
+      "set": "fresh",
+      "kind": "new",
+      "did": "apart",
+      "right": true,
+      "why": "Both ask whether to buy the insurance for the move, but the price has changed from $40 to $160."
+    },
+    {
+      "id": "f19",
+      "set": "fresh",
+      "kind": "new",
+      "did": "apart",
+      "right": true,
+      "why": "Both questions ask how many tables to set up, but the new question adds a city limit starting in May."
+    },
+    {
+      "id": "f20",
+      "set": "fresh",
+      "kind": "new",
+      "did": "joined",
+      "right": false,
+      "why": "Both questions ask who takes the photographs for a school event."
+    },
+    {
+      "id": "f21",
+      "set": "fresh",
+      "kind": "new",
+      "did": "apart",
+      "right": true,
+      "why": "Both questions ask if version 2 goes out on Thursday, but the new question adds testing failure details that might change the decision."
+    },
+    {
+      "id": "f22",
+      "set": "fresh",
+      "kind": "new",
+      "did": "apart",
+      "right": true,
+      "why": "Both questions ask for the monthly savings amount, but the new question introduces a rent increase that changes the choice for March onwards."
+    },
+    {
+      "id": "f23",
+      "set": "fresh",
+      "kind": "new",
+      "did": "apart",
+      "right": true,
+      "why": "Both ask for the length of an article, but for different sections."
+    },
+    {
+      "id": "f24",
+      "set": "fresh",
+      "kind": "new",
+      "did": "apart",
+      "right": true,
+      "why": "Both questions ask about renting a car, but they apply to different legs of the trip."
+    }
+  ]
+}

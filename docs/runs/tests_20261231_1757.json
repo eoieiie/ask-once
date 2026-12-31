@@ -1,0 +1,38 @@
+{
+  "at": "2026-12-31T08:57:45.336Z",
+  "commit": "fae320e",
+  "dirty": false,
+  "node": "v26.15.1",
+  "suites": [
+    {
+      "name": "unit",
+      "command": "npm run -s check",
+      "exitCode": 0,
+      "tests": 178,
+      "pass": 178,
+      "fail": 0,
+      "skipped": 0,
+      "ms": 2547
+    },
+    {
+      "name": "live on real Meko",
+      "command": "bash scripts/with_meko.sh npm run -s test:integration",
+      "exitCode": 0,
+      "tests": 9,
+      "pass": 9,
+      "fail": 0,
+      "skipped": 0,
+      "ms": 4657
+    },
+    {
+      "name": "browser",
+      "command": "npx playwright test",
+      "exitCode": 0,
+      "tests": 17,
+      "pass": 17,
+      "fail": 0,
+      "skipped": 0,
+      "ms": 64839
+    }
+  ]
+}

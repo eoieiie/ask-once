@@ -1,0 +1,45 @@
+name: check
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - name: Download Meko
+        id: meko
+        run: |
+          code=0; bash scripts/get_meko.sh || code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          if [ "$code" = 4 ]; then echo "::warning::Meko's release could not be downloaded, so the tests on real Meko did not run"; exit 0; fi
+          exit "$code"
+      - name: Tests on real Meko
+        if: steps.meko.outputs.code == '0'
+        run: bash scripts/with_meko.sh npm run -s test:integration
+      - name: Tests in a browser
+        run: |
+          npx playwright install --with-deps chromium
+          npm run test:ui
+  container:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t ask-once .
+      - name: The guided demo answers
+        run: |
+          docker run -d --rm --init -p 7811:7800 --name desk ask-once
+          for i in $(seq 60); do curl -fs -o /dev/null http://127.0.0.1:7811/ && break; sleep 1; done
+          curl -fs http://127.0.0.1:7811/ | grep -q 'Ask Once'
+          docker logs desk
+          if docker logs desk 2>&1 | grep -q 'No Meko in this image'; then echo "::warning::Meko's release could not be downloaded, so the container ran the guided demo without it"; fi

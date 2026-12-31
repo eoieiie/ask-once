@@ -1,0 +1,418 @@
+{
+  "at": "2026-12-28T12:24:56.256Z",
+  "commit": "1883d65",
+  "dirty": false,
+  "store": "Meko Cloud",
+  "model": true,
+  "run": "run-245e2d93",
+  "traces": 14,
+  "byKind": {
+    "rule_approved": 1,
+    "decided": 10,
+    "action_stopped": 1,
+    "followed": 2
+  },
+  "ledgerChain": {
+    "ok": true,
+    "rows": 72
+  },
+  "learned": [
+    {
+      "card": "card-4",
+      "question": "Search results are saved for 24 hours, so sale prices can show a day late. Change it?",
+      "before": "low",
+      "after": "high",
+      "match": 0.79,
+      "by": "meko",
+      "firstBest": null
+    },
+    {
+      "card": "card-5",
+      "question": "The new checkout page is ready to ship tonight. Pick how to release it.",
+      "before": "low",
+      "after": "high",
+      "match": 0.75,
+      "by": "meko",
+      "firstBest": 0.26
+    },
+    {
+      "card": "card-6",
+      "question": "Coffee filters sell out in 4 days at the current rate. Reorder 200 now?",
+      "before": "low",
+      "after": "mid",
+      "match": 0.75,
+      "by": "meko",
+      "firstBest": 0.31
+    },
+    {
+      "card": "card-7",
+      "question": "A customer wants a new delivery address after the parcel left. Pay $8 to redirect it?",
+      "before": "low",
+      "after": "high",
+      "match": 0.81,
+      "by": "meko",
+      "firstBest": 0.29
+    },
+    {
+      "card": "card-8",
+      "question": "Card fees rose 0.3% this month. Raise the free shipping minimum from $40 to $45?",
+      "before": "low",
+      "after": "high",
+      "match": 0.8,
+      "by": "meko",
+      "firstBest": 0.35
+    },
+    {
+      "card": "card-9",
+      "question": "On Monday mornings, 1 in 20 searches is very slow. Move search to a bigger server?",
+      "before": "low",
+      "after": "mid",
+      "match": 0.66,
+      "by": "meko",
+      "firstBest": 0.4
+    },
+    {
+      "card": "card-10",
+      "question": "Three customers asked for paper receipts in the box. Add them to every order?",
+      "before": "low",
+      "after": "high",
+      "match": 0.78,
+      "by": "meko",
+      "firstBest": 0.47
+    },
+    {
+      "card": "card-11",
+      "question": "Last month's ads cost $640 and brought 41 orders. Keep the same budget?",
+      "before": "low",
+      "after": "high",
+      "match": 0.81,
+      "by": "meko",
+      "firstBest": 0.47
+    },
+    {
+      "card": "card-12",
+      "question": "The holiday box design is three days late. Ship December orders in plain boxes?",
+      "before": "low",
+      "after": "high",
+      "match": 0.82,
+      "by": "meko",
+      "firstBest": 0.41
+    },
+    {
+      "card": "card-13",
+      "question": "The new discount code tool can start on one test code or on all codes. Which first?",
+      "before": "low",
+      "after": "high",
+      "match": 0.79,
+      "by": "meko",
+      "firstBest": 0.36
+    }
+  ],
+  "checkedByMeko": 10,
+  "promoted": 2,
+  "cards": 14,
+  "decided": 10,
+  "followed": 2,
+  "rules": 1,
+  "actions": 2,
+  "requests": 1,
+  "traceRows": [
+    {
+      "seq": 6,
+      "at": "2026-12-28T12:21:02.578Z",
+      "subject": "rule-3",
+      "kind": "rule_approved",
+      "datapackId": "05262ad0-7dfb-4b4b-9495-27dc5a579929",
+      "conversationId": "2d8e6952a82a43a0994ffdb2a0c82e52",
+      "messageId": "5948645588352c519b4da2598c1c4ffc"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-28T12:21:24.724Z",
+      "subject": "card-4",
+      "kind": "decided",
+      "datapackId": "aa5b1d57-3135-4d21-988c-19e9ac5dfa36",
+      "conversationId": "85fe86e6a74242f7a8cb0ce1935c47be",
+      "messageId": "4c11216159f3d1152259cd93d879110d"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-28T12:21:45.937Z",
+      "subject": "card-5",
+      "kind": "decided",
+      "datapackId": "aa5b1d57-3135-4d21-988c-19e9ac5dfa36",
+      "conversationId": "a3152842efb0416bb8d532c459b78898",
+      "messageId": "191d700240672da7dcac1ac034e9bf20"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-28T12:22:06.277Z",
+      "subject": "card-6",
+      "kind": "decided",
+      "datapackId": "aa5b1d57-3135-4d21-988c-19e9ac5dfa36",
+      "conversationId": "85fe86e6a74242f7a8cb0ce1935c47be",
+      "messageId": "7c9ce29d5d81fb8e253c4946a978ea41"
+    },
+    {
+      "seq": 25,
+      "at": "2026-12-28T12:22:28.834Z",
+      "subject": "card-7",
+      "kind": "decided",
+      "datapackId": "aa5b1d57-3135-4d21-988c-19e9ac5dfa36",
+      "conversationId": "35d5d724edb34425995f79b591691358",
+      "messageId": "9c85c9d9207b6bfa99a0c18b862d0d73"
+    },
+    {
+      "seq": 30,
+      "at": "2026-12-28T12:22:50.055Z",
+      "subject": "card-8",
+      "kind": "decided",
+      "datapackId": "aa5b1d57-3135-4d21-988c-19e9ac5dfa36",
+      "conversationId": "cd5efd04a723447b87d1dfdf41f4f67d",
+      "messageId": "1b5c5e6c1798309d8055a67bd147d917"
+    },
+    {
+      "seq": 35,
+      "at": "2026-12-28T12:23:09.831Z",
+      "subject": "card-9",
+      "kind": "decided",
+      "datapackId": "aa5b1d57-3135-4d21-988c-19e9ac5dfa36",
+      "conversationId": "a3152842efb0416bb8d532c459b78898",
+      "messageId": "2f3ea9b9b4a1a25c54549d0143791f82"
+    },
+    {
+      "seq": 40,
+      "at": "2026-12-28T12:23:34.208Z",
+      "subject": "card-10",
+      "kind": "decided",
+      "datapackId": "aa5b1d57-3135-4d21-988c-19e9ac5dfa36",
+      "conversationId": "35d5d724edb34425995f79b591691358",
+      "messageId": "026dda215041cd4c62ba4e9f1fd78f46"
+    },
+    {
+      "seq": 45,
+      "at": "2026-12-28T12:23:55.350Z",
+      "subject": "card-11",
+      "kind": "decided",
+      "datapackId": "aa5b1d57-3135-4d21-988c-19e9ac5dfa36",
+      "conversationId": "cd5efd04a723447b87d1dfdf41f4f67d",
+      "messageId": "5745062e150a48f0876bc7e9d4f54540"
+    },
+    {
+      "seq": 50,
+      "at": "2026-12-28T12:24:17.229Z",
+      "subject": "card-12",
+      "kind": "decided",
+      "datapackId": "aa5b1d57-3135-4d21-988c-19e9ac5dfa36",
+      "conversationId": "85fe86e6a74242f7a8cb0ce1935c47be",
+      "messageId": "6ccf5a480aa4a1ccf871ffb4f725b8e6"
+    },
+    {
+      "seq": 55,
+      "at": "2026-12-28T12:24:39.422Z",
+      "subject": "card-13",
+      "kind": "decided",
+      "datapackId": "aa5b1d57-3135-4d21-988c-19e9ac5dfa36",
+      "conversationId": "a3152842efb0416bb8d532c459b78898",
+      "messageId": "e409269bc1fc31a296b0e46c5b03ba9b"
+    },
+    {
+      "seq": 62,
+      "at": "2026-12-28T12:24:49.067Z",
+      "subject": "action-16",
+      "kind": "action_stopped",
+      "datapackId": "aa5b1d57-3135-4d21-988c-19e9ac5dfa36",
+      "conversationId": "35d5d724edb34425995f79b591691358",
+      "messageId": "2d42fd6826bce8a6d33084233ea0c3ee"
+    },
+    {
+      "seq": 68,
+      "at": "2026-12-28T12:24:52.934Z",
+      "subject": "card-18",
+      "kind": "followed",
+      "datapackId": "aa5b1d57-3135-4d21-988c-19e9ac5dfa36",
+      "conversationId": "cd5efd04a723447b87d1dfdf41f4f67d",
+      "messageId": "2463e5498e9af0f5ad5f33378233c524"
+    },
+    {
+      "seq": 72,
+      "at": "2026-12-28T12:24:56.245Z",
+      "subject": "card-19",
+      "kind": "followed",
+      "datapackId": "aa5b1d57-3135-4d21-988c-19e9ac5dfa36",
+      "conversationId": "35d5d724edb34425995f79b591691358",
+      "messageId": "13e8f8d729da859e032f8da05f823d37"
+    }
+  ],
+  "selfLearning": {
+    "datapackId": "aa5b1d57-3135-4d21-988c-19e9ac5dfa36",
+    "quality": {
+      "pct": 0,
+      "potential_pct": 100,
+      "searches": 13,
+      "high": 0
+    },
+    "gaps": [
+      {
+        "query": "The new checkout page is ready to ship tonight. Pick how to release it.",
+        "first": {
+          "band": "low",
+          "best": 0.2588,
+          "reason": "weak_match"
+        },
+        "state": "verified",
+        "now": {
+          "run_no": 1,
+          "band": "high",
+          "best_score": 0.7529
+        }
+      },
+      {
+        "query": "The refund note for the sale says how late new prices can show in search. Which one should it say?",
+        "first": {
+          "band": "mid",
+          "best": 0.672,
+          "reason": "partial_match"
+        },
+        "state": "open",
+        "now": null
+      },
+      {
+        "query": "During last weekend's flash sale, 31 orders were charged full price. Refund the difference?",
+        "first": {
+          "band": "low",
+          "best": 0.3778,
+          "reason": "weak_match"
+        },
+        "state": "open",
+        "now": null
+      },
+      {
+        "query": "The new discount code tool can start on one test code or on all codes. Which first?",
+        "first": {
+          "band": "low",
+          "best": 0.3626,
+          "reason": "weak_match"
+        },
+        "state": "verified",
+        "now": {
+          "run_no": 1,
+          "band": "high",
+          "best_score": 0.7862
+        }
+      },
+      {
+        "query": "The holiday box design is three days late. Ship December orders in plain boxes?",
+        "first": {
+          "band": "low",
+          "best": 0.4094,
+          "reason": "weak_match"
+        },
+        "state": "verified",
+        "now": {
+          "run_no": 1,
+          "band": "high",
+          "best_score": 0.8238
+        }
+      },
+      {
+        "query": "Last month's ads cost $640 and brought 41 orders. Keep the same budget?",
+        "first": {
+          "band": "low",
+          "best": 0.469,
+          "reason": "weak_match"
+        },
+        "state": "verified",
+        "now": {
+          "run_no": 1,
+          "band": "high",
+          "best_score": 0.8105
+        }
+      },
+      {
+        "query": "Three customers asked for paper receipts in the box. Add them to every order?",
+        "first": {
+          "band": "low",
+          "best": 0.4711,
+          "reason": "weak_match"
+        },
+        "state": "verified",
+        "now": {
+          "run_no": 1,
+          "band": "high",
+          "best_score": 0.7795
+        }
+      },
+      {
+        "query": "Search is slow at p95 every Monday morning. Move it to a bigger server?",
+        "first": {
+          "band": "low",
+          "best": 0.3959,
+          "reason": "weak_match"
+        },
+        "state": "unverified",
+        "now": {
+          "run_no": 1,
+          "band": "mid",
+          "best_score": 0.6582
+        }
+      },
+      {
+        "query": "Card fees rose 0.3% this month. Raise the free shipping minimum from $40 to $45?",
+        "first": {
+          "band": "low",
+          "best": 0.3477,
+          "reason": "weak_match"
+        },
+        "state": "verified",
+        "now": {
+          "run_no": 1,
+          "band": "high",
+          "best_score": 0.7968
+        }
+      },
+      {
+        "query": "A customer wants a new delivery address after the parcel left. Pay $8 to redirect it?",
+        "first": {
+          "band": "low",
+          "best": 0.2879,
+          "reason": "weak_match"
+        },
+        "state": "verified",
+        "now": {
+          "run_no": 1,
+          "band": "high",
+          "best_score": 0.8132
+        }
+      },
+      {
+        "query": "Coffee filters sell out in 4 days at the current rate. Reorder 200 now?",
+        "first": {
+          "band": "low",
+          "best": 0.3108,
+          "reason": "weak_match"
+        },
+        "state": "unverified",
+        "now": {
+          "run_no": 1,
+          "band": "mid",
+          "best_score": 0.7482
+        }
+      },
+      {
+        "query": "Search results are saved for 24 hours, so sale prices can show a day late. Change it?",
+        "first": {
+          "band": "low",
+          "best": null,
+          "reason": "nothing_matched"
+        },
+        "state": "verified",
+        "now": {
+          "run_no": 1,
+          "band": "high",
+          "best_score": 0.7867
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "ask-once",
+  "version": "0.0.1",
+  "author": "Byeongjoo Hwang",
+  "private": true,
+  "description": "A question desk for people who delegate work to many AI agents, built on Meko.",
+  "type": "module",
+  "engines": {
+    "node": ">=23.6"
+  },
+  "scripts": {
+    "typecheck": "tsc -p . --noEmit",
+    "test:lib": "node --test tests/lib/*.test.ts tests/meko/*.test.ts tests/llm/*.test.ts",
+    "test:integration": "node --test tests/integration/*.test.ts",
+    "check": "npm run -s typecheck && npm run -s test:lib",
+    "test:ui": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1",
+    "@types/node": "^24.19.4",
+    "typescript": "^5.9.3"
+  }
+}

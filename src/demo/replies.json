@@ -1,0 +1,453 @@
+{
+ "32746e539bec6c9ac3b42f38f1289b512a6b88907c92807cbff6748e0256b45a": {
+  "at": "2026-12-28T11:11:53.206Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"Canary\",\n    \"p95\",\n    \"blast radius\"\n  ],\n  \"reason\": \"The card used unfamiliar technical terms like Canary, p95, and blast radius that the person did not know.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 235,
+    "output": 71
+   }
+  }
+ },
+ "d1ce76639e2d6dac4e2752a204801fc19eea6cbf26aba186c860f66f98df7290": {
+  "at": "2026-12-28T11:13:07.090Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"ship\"\n  ],\n  \"reason\": \"The card failed because the person did not know the word ship.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 249,
+    "output": 48
+   }
+  }
+ },
+ "75040c38ba0bc4abb9e44d6a59b711d1686d18e5cfe8003fd9ad8be2939dcbbc": {
+  "at": "2026-12-28T11:13:17.123Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"lag\"\n  ],\n  \"reason\": \"The card failed because it used the unfamiliar word lag.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 258,
+    "output": 45
+   }
+  }
+ },
+ "3b71a1d95af1c489614e7e4901422729df4ec9443cba15f1670962fcf342f290": {
+  "at": "2026-12-28T11:13:26.844Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"flash sale\"\n  ],\n  \"reason\": \"The card failed because the person did not know the meaning of the word flash sale.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 257,
+    "output": 52
+   }
+  }
+ },
+ "dda383089231a6810fd46e79a281f502f1edca96a403307528224064405012f3": {
+  "at": "2026-12-29T08:03:08.025Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"canary\",\n    \"p95\",\n    \"blast radius\"\n  ],\n  \"reason\": \"The card used technical terms like canary, p95, and blast radius that the person did not know.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 248,
+    "output": 70
+   }
+  }
+ },
+ "c4d1663a757d404c174b7174204950d67eb388d83588020319b2208401d2f359": {
+  "at": "2026-12-29T08:20:31.823Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"Refunding price difference for 31 orders\",\n  \"waiting\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"Refunding price difference for 31 orders\",\n      \"about\": \"same\",\n      \"new_fact\": \"The books show\",\n      \"changes_choice\": \"no\",\n      \"why\": \"Both questions ask whether to refund the difference for the 31 orders from last weekend's sale.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 431,
+    "output": 118
+   }
+  }
+ },
+ "679cdc4efbf6953d2a58ec62d7a2d9e0f2958ad1b0ab2c5b12b2d93b59b20ae6": {
+  "at": "2026-12-30T08:05:43.192Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"how long search results are saved\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"how to release the new checkout page\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about a checkout page release strategy and has nothing to do with search results caching duration.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 548,
+    "output": 109
+   }
+  }
+ },
+ "3460a3333e49bbe7e7e00607aae58c2811b1fddc61f15618f74048fd33240fbc": {
+  "at": "2026-12-30T08:05:54.710Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"how late new prices can show in search\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"how late sale prices can show in search\",\n      \"about\": \"same\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision already settled the exact same question about search price delay.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"how to release the new checkout page\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision is about releasing the checkout page, which has nothing to do with search price delay.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 602,
+    "output": 188
+   }
+  }
+ },
+ "6943b8e0b8b9fd835630e03c43e24e0cee482a15c4b026897cda2c703d2e9e44": {
+  "at": "2026-12-30T08:05:57.628Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"whether to refund the difference for the 31 orders charged full price\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"how long search results are saved\",\n      \"about\": \"related\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision addresses search result caching durations rather than order refunds.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"how to release the new checkout page\",\n      \"about\": \"related\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision covers the deployment rollout strategy for a checkout page rather than processing order refunds.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 608,
+    "output": 187
+   }
+  }
+ },
+ "20f1fd2d406b1c7e4a8f84820123005e97a532d14776d99b6d6058b2677b8d89": {
+  "at": "2026-12-30T08:06:19.778Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"refund the price difference for 31 orders\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"retention time for search results and sale prices lag\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision talks about search results and sale price delay, which is unrelated to refunding customers from past orders.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"release method for the new checkout page\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about rolling out a checkout page, which has nothing to do with issuing refunds for past purchases.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 610,
+    "output": 201
+   }
+  }
+ },
+ "35e48113e9309bf0cf04a05b3b9b976d304100ebd112c930c20847caef7b1fad": {
+  "at": "2026-12-30T08:06:21.967Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"how late new prices can show in search on the refund note\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"how long search results are saved before sale prices show\",\n      \"about\": \"same\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision directly settled how long search results are saved and when sale prices show, which is the exact topic of the new question.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"how to release the new checkout page\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about releasing the checkout page, which has nothing to do with search result timing or refund notes.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 608,
+    "output": 209
+   }
+  }
+ },
+ "1a8db02890f82bdd6d1c9111ed1857926079e5783aff5202a6d90a9f155bfcbf": {
+  "at": "2026-12-30T08:06:31.102Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"whether to refund the difference for the 31 orders charged full price during the flash sale\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"how long search results are saved before sale prices show\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about cache duration for search results rather than issuing refunds for past orders.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"how to release the new checkout page to visitors\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about the rollout strategy for the checkout page rather than handling order refunds.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 614,
+    "output": 202
+   }
+  }
+ },
+ "82070b067038cb4a1376ab2933f17f59f49d2b16db5f50ac473cb7b3ad24b896": {
+  "at": "2026-12-30T08:06:38.705Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"whether to refund customers who paid full price due to delayed sale prices\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"the duration for which search results are saved\",\n      \"about\": \"related\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision deals with technical cache duration rather than issuing refunds for past orders.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"the release strategy for the new checkout page\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about rolling out a new checkout page feature and has nothing to do with refunding customers.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 616,
+    "output": 197
+   }
+  }
+ },
+ "b58530f292a3d5f368affa590ebb1b2a9d3f7a14a76091a11f33ae788842eae0": {
+  "at": "2026-12-30T08:06:51.657Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"search results cache duration for sale prices\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"checkout page release method\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"The past decision is about releasing the checkout page and has nothing to do with the search results cache duration.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 547,
+    "output": 108
+   }
+  }
+ },
+ "896c070933aa4a151b03b2e2a2f557226bbfbf3795180621d83b82826bbb2718": {
+  "at": "2026-12-30T08:07:04.582Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"how late new prices can show in search\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"search results are saved for 24 hours\",\n      \"about\": \"same\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision directly settled how long search results are saved and how late sale prices can show.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"how to release the new checkout page\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about shipping the checkout page and has nothing to do with search prices.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 601,
+    "output": 191
+   }
+  }
+ },
+ "1f612699e784ee1afc36e28770d4dacea7f8f5e593850c0200af9f0014d01fc9": {
+  "at": "2026-12-30T08:07:07.075Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"whether to refund the difference for the 31 orders\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"how long search results are saved\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision is about search result cache duration, which is unrelated to refunding orders charged full price during a flash sale.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"how to release the new checkout page\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision is about the release rollout strategy for the new checkout page, which has nothing to do with issuing refunds for past orders.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 607,
+    "output": 207
+   }
+  }
+ },
+ "86708e3b2647221f8d4d7410e308c0086ea330b01c9c129cd16a004dd88330c9": {
+  "at": "2026-12-30T08:07:14.498Z",
+  "reply": {
+   "text": "{\"decides\": \"whether to refund the 31 full-price orders from last weekend\", \"verdicts\": [{\"id\": \"d1\", \"decides\": \"how long search results are saved\", \"about\": \"related\", \"new_fact\": \"\", \"changes_choice\": \"no\", \"why\": \"The decision about search result caching is about system lag and has nothing to do with refunding specific past sale orders.\"}, {\"id\": \"d2\", \"decides\": \"how to release the new checkout page\", \"about\": \"other\", \"new_fact\": \"\", \"changes_choice\": \"no\", \"why\": \"The decision about releasing the checkout page concerns software deployment and is unrelated to customer refunds.\"}]}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 609,
+    "output": 152
+   }
+  }
+ },
+ "3d9341f54bbf0d71792568bc2c485805ba8a221f6f7c72e2a32caef3c2667fa1": {
+  "at": "2026-12-30T08:07:16.632Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"how late new prices can show in search on the refund note\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"search results cache duration\",\n      \"about\": \"same\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision already settled the exact same question about how long search results are saved and when prices show.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"checkout page release strategy\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about releasing the new checkout page and has nothing to do with search prices or refund notes.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 607,
+    "output": 193
+   }
+  }
+ },
+ "fa27c82a62c4b92e6ef99e1ef2a3a570b94e53098bf21c9c1b0ff73e49f460f2": {
+  "at": "2026-12-30T08:07:21.658Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"whether to refund the difference for the 31 orders charged full price during the flash sale\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"how long search results are saved before showing sale prices\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about cache duration for search results and has nothing to do with refunding orders.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"how to release the new checkout page tonight\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about the release strategy for the checkout page and has nothing to do with order refunds.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 613,
+    "output": 206
+   }
+  }
+ },
+ "9c48eabbc66b84ee79258bdb82eb0f6cbb6e6f31bf860ef75222766c1243d7c2": {
+  "at": "2026-12-30T08:07:32.581Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"whether to refund full price to customers from last weekend's sale\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"how long search results are saved before sale prices show\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision addresses search result caching durations, which is unrelated to issuing refunds for past orders.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"how to release the new checkout page\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about deploying a new checkout page rollout strategy, which has nothing to do with refunding customers who paid full price.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 615,
+    "output": 205
+   }
+  }
+ },
+ "013ec5836243b3439e3a325c844022284a8ccbf582d0975c8e29927eeb3926ef": {
+  "at": "2026-12-30T08:08:07.157Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"how to release the new checkout page\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"duration to save search results before sale prices update\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"The past decision is about search result cache duration, which has nothing to do with releasing the checkout page.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 537,
+    "output": 113
+   }
+  }
+ },
+ "a782158702e901f8024111388cf724d64256380c00675b13152e7fed5250e6ee": {
+  "at": "2026-12-30T08:08:08.287Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"reordering 200 coffee filters now\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"search results saving duration and price display timing\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision deals with search results and price display times, which has nothing to do with ordering coffee filters.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"release strategy for the new checkout page\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision deals with releasing a checkout page, which has nothing to do with ordering coffee filters.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 608,
+    "output": 197
+   }
+  }
+ },
+ "24642535b2f94f9c3a1b3e71c7b088731b216553040bb633bc929a7f066a360d": {
+  "at": "2026-12-30T08:08:20.859Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"whether to pay $8 to redirect a parcel to a new address after it has left\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"how to release the new checkout page\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about releasing a new checkout page, which has nothing to do with parcel delivery addresses.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"whether to reorder coffee filters now\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about reordering coffee stock, which is unrelated to redirecting a customer parcel.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"decides\": \"whether to shorten the search results cache duration\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision concerns search result caching times and has no connection to parcel redirection.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 663,
+    "output": 279
+   }
+  }
+ },
+ "a4c68f476988f4f8b6c17873b5d94929bfbdbfb21aa4d830c8b38e6c32386334": {
+  "at": "2026-12-30T08:08:22.272Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"Raise the free shipping minimum from $40 to $45\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"Pay $8 to redirect a parcel\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision concerns parcel redirection fees, which is completely unrelated to the free shipping minimum.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"Reorder 200 coffee filters\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about inventory reordering for coffee filters, having nothing to do with shipping thresholds.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"decides\": \"Release the new checkout page to 5% of visitors\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision addresses the rollout strategy for a checkout page, not shipping fees.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 665,
+    "output": 276
+   }
+  }
+ },
+ "a90bcbfe1d743ec5527cdfe529a83f006f33f02a97be640c92ce08988a8630ff": {
+  "at": "2026-12-30T08:08:27.266Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"Move search to a bigger server\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"Shorten search results cache duration to 1 hour\",\n      \"about\": \"related\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision addresses search result caching time rather than the server size for search.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"Release the new checkout page to 5% of visitors for one hour\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about the checkout page rollout rather than the search server.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"decides\": \"Reorder 200 coffee filters now\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision concerns coffee filter inventory rather than search infrastructure.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 691,
+    "output": 265
+   }
+  }
+ },
+ "0b8c43bd13be9e5f81fbe44b9bb20a485a1dce593f70eef8e098abb90f7f7ec1": {
+  "at": "2026-12-30T08:08:32.799Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"adding paper receipts to every order\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"releasing the new checkout page to 5% of visitors\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about a website checkout release strategy, which has nothing to do with paper receipts.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"paying $8 to redirect a parcel to a new address\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about shipping address changes, which is unrelated to adding receipts to orders.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"decides\": \"keeping the free shipping minimum at $40 despite card fee increases\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about the free shipping order threshold, not about paper receipts in boxes.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 654,
+    "output": 281
+   }
+  }
+ },
+ "19b15dbbb07fd5adfb0c5f0615751c5e31f208be0ab364f7c8643e72d20bc707": {
+  "at": "2026-12-30T08:08:37.364Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"ad budget: keep $640 or cut to $400\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"free shipping minimum: keep at $40 or raise to $45\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about free shipping thresholds, which has nothing to do with advertising budgets.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"coffee filters reorder: reorder 200 now or wait\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about inventory reordering for coffee filters, which has nothing to do with ad budgets.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"decides\": \"search results cache duration: shorten to 1 hour or keep 24 hours\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about database cache expiration times for search results, which is unrelated to advertising spend.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 673,
+    "output": 302
+   }
+  }
+ },
+ "123d0331e06dfe1a4eb4eb9e6f007ef9790115f1e20a52ccb9afec15ce7c6c19": {
+  "at": "2026-12-30T08:08:42.170Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"Ship December orders in plain boxes\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"Release the new checkout page\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"It talks about website checkout release instead of shipping boxes.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"Add paper receipts to boxes\",\n      \"about\": \"related\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"It concerns box contents but not holiday box designs or shipment delays.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"decides\": \"Change search results cache time\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"It is about search price updates rather than holiday packaging.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 648,
+    "output": 242
+   }
+  }
+ },
+ "96803a67ad9b9c786e565a9babcee88852e30f1819ce5f9fd556e7df0ef91b53": {
+  "at": "2026-12-30T08:08:52.526Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"the discount code tool starting on one test code or all codes\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"adding paper receipts to every order or only when asked\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"It is about paper receipts rather than the discount code tool.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"shipping December orders in plain boxes or waiting for the holiday box design\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"It is about holiday box packaging rather than the discount code tool.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"decides\": \"raising the free shipping minimum due to card fee increases\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"It is about the free shipping minimum rather than the discount code tool.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 632,
+    "output": 270
+   }
+  }
+ },
+ "c8e1bd119ac871a6059295b47825d25995c8ccb78da6a862b37d3ba0b7d7c107": {
+  "at": "2026-12-30T08:09:09.536Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"whether to refund the difference for 31 orders charged full price during last weekend's flash sale\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"ad budget for last month\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about advertising budget and has nothing to do with refunding flash sale orders.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"paying to redirect a parcel\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about a parcel delivery address and has nothing to do with refunding flash sale orders.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"decides\": \"shipping minimum due to card fees\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about the free shipping minimum and has nothing to do with refunding flash sale orders.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 665,
+    "output": 280
+   }
+  }
+ },
+ "36b3e7541ed38f67bd8e05ca507367269ac1d6be28062d871a2af28f67f91f9a": {
+  "at": "2026-12-30T08:09:21.089Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"how late new prices can show in search on the refund note\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"how long search results are saved before prices update\",\n      \"about\": \"same\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision already settled search result caching and price update timing.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"whether to reorder 200 coffee filters now\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about coffee filter inventory and has nothing to do with search prices.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"decides\": \"whether to keep the monthly ad budget at $640\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about advertising spend and does not address search price notes.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 667,
+    "output": 273
+   }
+  }
+ },
+ "b31e815f72bad166a9c94d39102b8949c6113c2babc4dd436f622fe876bc1914": {
+  "at": "2026-12-30T08:09:27.507Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"whether to change the free shipping minimum to $45\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"whether to raise the free shipping minimum from $40 to $45\",\n      \"about\": \"same\",\n      \"new_fact\": \"A customer asked whether free shipping will start at $45 now that card fees went up.\",\n      \"changes_choice\": \"no\",\n      \"why\": \"It is the exact same question that was already decided and the new prompt only mentions a customer asking about the same topic.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"whether to pay $8 to redirect a parcel\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"It deals with parcel redirection fees and has nothing to do with the free shipping minimum.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"decides\": \"whether to keep the monthly ad budget at $640\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"It is about advertising budgets and orders rather than the free shipping threshold.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 667,
+    "output": 307
+   }
+  }
+ },
+ "878c7b635acc62de0c64f458ecf191d7f1449e933c5e8cac23047ad1b2a1c25c": {
+  "at": "2026-12-30T08:09:38.886Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"Reorder 200 coffee filters now\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"Release the new checkout page to 5% of visitors for one hour\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about shipping the checkout page, which has nothing to do with ordering coffee filters.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"Shorten search results cache time to 1 hour\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about cache duration for search results, which has nothing to do with inventory for coffee filters.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 608,
+    "output": 205
+   }
+  }
+ },
+ "89de3de97354b025531ddbcbcf6a4940329705713dde77e8562bd509faed6260": {
+  "at": "2026-12-30T08:09:44.572Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"whether to move search to a bigger server\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"how long search results are saved\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision is about caching duration rather than server hardware.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"the free shipping minimum amount\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision is about shipping thresholds and card fees rather than search servers.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"decides\": \"whether to pay for a parcel address redirection\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision is about customer delivery addresses rather than server infrastructure.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 690,
+    "output": 253
+   }
+  }
+ },
+ "fe40fc6b4158cdfe6fc3e9850adafd57d62dff0ffa378fbf176d95c9cda84d46": {
+  "at": "2026-12-30T08:10:01.253Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"whether to add paper receipts to every order\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"whether to pay $8 to redirect a parcel\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision is about paying to redirect a parcel, which has nothing to do with adding paper receipts to orders.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"how to release the new checkout page\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision is about releasing a new checkout page, which is unrelated to paper receipts in boxes.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"decides\": \"how long search results are saved\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision is about search result caching duration, which has nothing to do with paper receipts.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 659,
+    "output": 278
+   }
+  }
+ },
+ "8921c781dce7a0af70208f18b6954a5bf28330b0ec3ed0ccbbd5f05841023064": {
+  "at": "2026-12-30T08:10:02.390Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"ad budget for ads\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"search server\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision is about server infrastructure and has nothing to do with advertising budgets.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"free shipping minimum\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision is about the shipping fee threshold and does not relate to ad spending.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"decides\": \"paper receipts\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision is about adding paper receipts to packages, which is completely unrelated to marketing ads.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 668,
+    "output": 249
+   }
+  }
+ },
+ "92ef922a34ce076b750a0ebcc605526590cc53f66ae558dbebbc4cdba7a9e005": {
+  "at": "2026-12-30T08:10:07.618Z",
+  "reply": {
+   "text": "{\"decides\": \"holiday box design delay, whether to ship December orders in plain boxes\", \"verdicts\": [{\"id\": \"d1\", \"decides\": \"paper receipts in the box, whether to add them to every order\", \"about\": \"other\", \"new_fact\": \"\", \"changes_choice\": \"no\", \"why\": \"This decision is about paper receipts and has nothing to do with holiday box designs.\"}, {\"id\": \"d2\", \"decides\": \"ad budget for last month's ads, whether to keep the same budget\", \"about\": \"other\", \"new_fact\": \"\", \"changes_choice\": \"no\", \"why\": \"This decision is about advertising budgets and has nothing to do with holiday box designs.\"}, {\"id\": \"d3\", \"decides\": \"coffee filters, whether to reorder 200 now\", \"about\": \"other\", \"new_fact\": \"\", \"changes_choice\": \"no\", \"why\": \"This decision is about ordering coffee filters and has nothing to do with holiday box designs.\"}]}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 637,
+    "output": 224
+   }
+  }
+ },
+ "73a6c05ac541f79558cdefcb1362c92417d53d95b1062691ce97fe1907fdbf10": {
+  "at": "2026-12-30T08:10:18.427Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"discount code tool starting on one test code or all codes\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"checkout page release method\",\n      \"about\": \"related\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"It is about releasing a different tool entirely.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"paying to redirect a parcel\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"It concerns logistics and delivery addresses, which has nothing to do with software tools.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"decides\": \"search results cache duration\",\n      \"about\": \"related\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"It addresses a caching timeframe for search results, not the rollout strategy for the discount code tool.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 654,
+    "output": 254
+   }
+  }
+ },
+ "2e5e85198157d5f1e6466599eaa04f420ad3e552e9b99346dbe7065212fe49b1": {
+  "at": "2026-12-30T08:10:19.891Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"whether to refund the price difference for 31 orders charged full price during the flash sale, and how to issue the refunds\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"ad budget and expected order volume\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision is about advertising budgets from last month and has nothing to do with refunding flash sale orders.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"shipping holiday boxes late versus plain boxes\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision deals with holiday box shipping timelines and packaging, which is unrelated to order refunds.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"decides\": \"search results cache duration for sale prices\",\n      \"about\": \"related\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about website pricing cache updates during a sale, which is a related sale topic but does not settle whether to refund customers charged full price.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 664,
+    "output": 302
+   }
+  }
+ },
+ "dcff10d1d92c0159eab444f68fc4400ec6e6175734936c6f4a31b5ed5d60d6a0": {
+  "at": "2026-12-30T08:10:27.378Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"how late new prices show in search on the refund note\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"search results cache duration and price update delay\",\n      \"about\": \"same\",\n      \"new_fact\": \"The refund note for the sale says how late new prices can show in search.\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This past decision already settled how quickly prices update in search, and the new text on the refund note does not alter that choice.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"checkout page release percentage and rollback\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about releasing the new checkout page and has nothing to do with search prices or refund notes.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"decides\": \"discount code tool rollout strategy\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about starting the discount code tool with a test code and is completely unrelated to search prices.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 669,
+    "output": 300
+   }
+  }
+ },
+ "e5b5722b6710151fb5898f2196098424cf2e396b8f805962fa93ded3bcd4a8df": {
+  "at": "2026-12-30T08:10:40.898Z",
+  "reply": {
+   "text": "{\n  \"decides\": \"free shipping minimum: raise to $45 or keep at $40\",\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"decides\": \"free shipping minimum: raise to $45 or keep at $40\",\n      \"about\": \"same\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision was already made about the exact same free shipping minimum and the team already knew that card fees went up.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"decides\": \"discount code tool start: one test code or all codes\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about discount codes and has nothing to do with the free shipping minimum.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"decides\": \"paper receipts in the box: only when asked or every order\",\n      \"about\": \"other\",\n      \"new_fact\": \"\",\n      \"changes_choice\": \"no\",\n      \"why\": \"This decision is about paper receipts and has nothing to do with the free shipping minimum.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 661,
+    "output": 296
+   }
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+  "b9c7591d92c50b232307bda566191f3fcac1af1e1a7940419133aed68387330b": {
+    "at": "2026-12-19T09:22:55.177Z",
+    "reply": {
+      "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"canary\",\n    \"p95\"\n  ],\n  \"reason\": \"The card failed because it used technical terms like canary and p95 that the person did not know.\"\n}",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "input": 249,
+        "output": 63
+      }
+    }
+  },
+  "fd6124bc8b741a3fbe3abca48efa64770a359be7486811a09b6913cc35d568d7": {
+    "at": "2026-12-19T09:22:55.858Z",
+    "reply": {
+      "text": "{\n  \"cause\": \"too_many_options\",\n  \"words\": [],\n  \"reason\": \"The card provided too many choices for the person to easily decide.\"\n}",
+      "model": "gemini-3.5-flash-lite",
+      "usage": {
+        "input": 256,
+        "output": 40
+      }
+    }
+  }
+}

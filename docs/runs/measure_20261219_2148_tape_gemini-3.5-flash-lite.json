@@ -1,0 +1,1410 @@
+{
+ "78781004c45381c4aebade557d3294ce91cffcb969ae1b80e53db6d8979f0858": {
+  "at": "2026-12-19T12:48:45.884Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"ttl\"\n  ],\n  \"reason\": \"The card failed because it used the unfamiliar technical term ttl without explanation.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 250,
+    "output": 48
+   }
+  }
+ },
+ "5cbfe1344081cfa06f0392f2dd911bfe876c14ac54a8fe89b0cc8cc95fd71ab3": {
+  "at": "2026-12-19T12:48:50.101Z",
+  "reply": {
+   "text": "{\"verdicts\": [{\"id\": \"d1\", \"verdict\": \"no\", \"why\": \"The past decision concerns switching couriers due to a price increase, which is unrelated to redirecting a specific parcel.\"}]}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 324,
+    "output": 46
+   }
+  }
+ },
+ "32535329deb5ed0521a7b12396ebce342358cabb266d3ef741b3e0f55d554b87": {
+  "at": "2026-12-19T12:48:54.478Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"chargebacks\"\n  ],\n  \"reason\": \"The card failed because it used the unfamiliar term chargebacks which the user did not know.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 238,
+    "output": 53
+   }
+  }
+ },
+ "5c6ba2104e6b2052a2adda21e2889fa1a8ccd284344e899294d55823965b27da": {
+  "at": "2026-12-19T12:48:59.038Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision is about the retention period for product photos and is unrelated to running out of build minutes.\"}]}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 361,
+    "output": 38
+   }
+  }
+ },
+ "5c3e46a882f0328c0ed69b88eb0c56dcd2559d5e885ff4ae20e09ad5c12e8785": {
+  "at": "2026-12-19T12:49:03.551Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"too_many_options\",\n  \"words\": [],\n  \"reason\": \"The card failed because there were too many options for the person to easily choose from.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 254,
+    "output": 44
+   }
+  }
+ },
+ "fe662350733c817ad2ae844b85f2f520bab26c05e747a288a36be418bd45b7bb": {
+  "at": "2026-12-19T12:49:08.353Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision concerns redirecting a parcel and does not address changing the free shipping minimum.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"partly\",\n      \"why\": \"The past decision deals with handling a cost increase by absorbing it, but this new question introduces a different cost factor and specific price threshold change.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision is about blocking a specific fraudulent card, which is unrelated to raising the free shipping minimum.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 447,
+    "output": 171
+   }
+  }
+ },
+ "15a3ae10761eed4876561bf6019c00939ecb786801d3bd0d785d6fc5c54fcfd8": {
+  "at": "2026-12-19T12:49:12.666Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision discusses raising the free shipping minimum due to card fees, which is unrelated to adding a puzzle check to the contact form.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 334,
+    "output": 70
+   }
+  }
+ },
+ "c6a0fb13cd7d90d157c481232956c8932887f285171a00cb96dcefae22f55553": {
+  "at": "2026-12-19T12:49:17.179Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This decision is about a shipping minimum and does not address coffee filters or inventory reordering.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This decision is about courier pricing and switching couriers rather than inventory reorders.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This decision addresses redirecting an active shipment for a customer and does not relate to stock levels or coffee filters.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 452,
+    "output": 160
+   }
+  }
+ },
+ "2411dc32a217260841468a9e52e3c85f12ab87ce1e19a33ab9ca01e23273a48e": {
+  "at": "2026-12-19T12:49:21.626Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision discusses build minutes and costs, which is completely unrelated to warehouse stock sync frequency.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about handling broken rows in a product import file, which does not address the schedule for syncing warehouse stock.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 399,
+    "output": 117
+   }
+  }
+ },
+ "629a6daab53efa764fa1d1c1ef01bacfd20c995b0fd9d8078fd467966c334c38": {
+  "at": "2026-12-19T12:49:26.199Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision about build minutes is unrelated to the search server performance.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"The past decision about product import rows does not address the database search speed.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"The past decision about stock sync frequency is unrelated to upgrading the server for search latency.\"}]}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 483,
+    "output": 89
+   }
+  }
+ },
+ "899bbb9eb2123cbbc8e5ee0845525e1f599329da02d35fb0e5f2ab98ff20e752": {
+  "at": "2026-12-19T12:49:30.473Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"p95\"\n  ],\n  \"reason\": \"The card failed because it used the unfamiliar technical term p95 which the person did not know.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 271,
+    "output": 56
+   }
+  }
+ },
+ "54ad7a4bc9b1bb5e125ee881a189865b992641fa26c21cebfb05b01810cab0ff": {
+  "at": "2026-12-19T12:49:35.218Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"blast radius\"\n  ],\n  \"reason\": \"The card failed because the person did not know what the term blast radius meant.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 278,
+    "output": 51
+   }
+  }
+ },
+ "985171f762fb5c364d36674bbb20ed2834ca48b1b41fb052c1e2d3f06025e48d": {
+  "at": "2026-12-19T12:49:39.775Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about delivery address changes, which is unrelated to releasing a gift card page.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about changing the free shipping minimum due to card fees, which is unrelated to releasing a gift card page.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about blocking a specific credit card after refunds, which is unrelated to the release strategy for the gift card page.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 440,
+    "output": 173
+   }
+  }
+ },
+ "b4b7612772129654349231794b8de45fbf3b542ae3b07f7f95ebff6f72b10995": {
+  "at": "2026-12-19T12:49:44.148Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"Canary\"\n  ],\n  \"reason\": \"The card failed because it used the unfamiliar industry term canary without explaining it to the user.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 237,
+    "output": 53
+   }
+  }
+ },
+ "eb3d7dc5cc967234c07435614790d82c3d107f378e5ead79e6437ac369cf6737": {
+  "at": "2026-12-19T12:49:48.480Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"Rollback\"\n  ],\n  \"reason\": \"The card failed because it used the unfamiliar word rollback without explaining what it means.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 241,
+    "output": 51
+   }
+  }
+ },
+ "e15868c95cd57cdb2699dafc203d81d2ec36cc15e63dde1a1b97675266934f7a": {
+  "at": "2026-12-19T12:49:53.231Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This decision is about a gift card page release and does not answer the question regarding holiday box shipping.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This decision is about adjusting the free shipping minimum due to card fees and does not address holiday box designs.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This decision concerns courier prices and does not discuss whether to ship December orders in plain boxes.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 444,
+    "output": 162
+   }
+  }
+ },
+ "d92c449a6ae9759ef269fecfcc1fd4e45ecd4836a2beeb55ec179bf01b388823": {
+  "at": "2026-12-19T12:50:18.889Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"partly\",\n      \"why\": \"The past decision involved two chargebacks instead of one, which is a different number of disputes that could change the choice.\",\n      \"option\": \"block\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"It concerns coffee filter inventory rather than card chargebacks.\",\n      \"option\": \"\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"It discusses shipping minimums rather than card chargebacks.\",\n      \"option\": \"\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 442,
+    "output": 170
+   }
+  }
+ },
+ "3042902451b21e41bcf85ea1de69159529a0dbd2f45467874dbfcf31847ef86a": {
+  "at": "2026-12-19T12:50:23.092Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"chargeback\",\n    \"dispute\"\n  ],\n  \"reason\": \"The card failed because it used unfamiliar financial terms like chargeback and dispute which the person did not know.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 247,
+    "output": 62
+   }
+  }
+ },
+ "8b5c033dc30f07d5b2c27d844d0a94de75ef6f11e51ca818f8a705dc2f24ae4f": {
+  "at": "2026-12-19T12:50:27.659Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision deals with shipping minimums and card fees, which is completely unrelated to paper receipts in boxes.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision addresses holiday box designs and shipment timing, which does not answer the question about adding paper receipts.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision concerns reordering coffee filters, which has no bearing on customer requests for paper receipts.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 445,
+    "output": 167
+   }
+  }
+ },
+ "e9d626ba9908f3e24ef331e72a6bd508e1b9b186f23567d9f2091505572ec402": {
+  "at": "2026-12-19T12:50:32.183Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision discusses free shipping minimums and card fees, which is unrelated to free gift wrap and average order value.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about paper receipts in boxes rather than free gift wrapping and its effect on average order value.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision refers to the rollout strategy of a gift card page, not the ongoing use of free gift wrap.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 444,
+    "output": 172
+   }
+  }
+ },
+ "c4a508ecf11c5253f10498f01ca9e8eda293a915c062015b275f441e577cdb08": {
+  "at": "2026-12-19T12:50:36.424Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"AOV\"\n  ],\n  \"reason\": \"The card failed because it used the unfamiliar acronym AOV without explaining it.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 242,
+    "output": 50
+   }
+  }
+ },
+ "781808e95ba71e8aef9846d003e00aca860bff00c02b1775d40cc4c076cc8314": {
+  "at": "2026-12-19T12:50:41.003Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision concerns releasing a gift card page, which is entirely unrelated to updating a library for a security fix.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 322,
+    "output": 66
+   }
+  }
+ },
+ "ba107af42f49f1131e1edbd20bc0400c03422b0664a66724dc4fcd72963596d6": {
+  "at": "2026-12-19T12:50:45.937Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision is about photo cache retention times, which is a completely different feature and context than holiday sale pricing.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision concerns inventory reordering quantities and timelines, which does not relate to price cache TTL.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision addresses build minute shortages for CI/CD pipelines, which is unrelated to sale price update intervals.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 473,
+    "output": 168
+   }
+  }
+ },
+ "ccfa5328d2e416a1a4b79a423596e608e456da68b8a6406cd9b032cc27bba2f6": {
+  "at": "2026-12-19T12:50:50.140Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision addresses price increases rather than delivery speed improvements.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision is about shipping minimums related to card fee changes.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision discusses paper receipts rather than courier services.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 441,
+    "output": 140
+   }
+  }
+ },
+ "70d934dc718465c4429d7d10fd597e5b061c994ae83f03f57da025c1f0113fc2": {
+  "at": "2026-12-19T12:51:15.564Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about reordering coffee filters and does not address the advertising budget question.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision deals with redirecting a parcel to a new address and is unrelated to ad spending.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision discusses blocking a specific credit card and has nothing to do with the monthly ad budget.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 452,
+    "output": 161
+   }
+  }
+ },
+ "356e32c415b76d1be79269e94d8aa8c777a405279cb6e0de54957d38da0223dc": {
+  "at": "2026-12-19T12:51:19.860Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"partly\",\n      \"why\": \"It involves a phased rollout approach similar to a small trial, but applies to a different tool and specific rollout options.\",\n      \"option\": \"one\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"It is about paper receipts and does not address the discount code tool.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"It is about free gift wrap and does not address the discount code tool.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 430,
+    "output": 164
+   }
+  }
+ },
+ "be555dbd9c326e94c28ba27378044b30405511196a2aa67c8a0fb144d2cb0d34": {
+  "at": "2026-12-19T12:51:24.283Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"yes\",\n      \"why\": \"The past decision already explicitly decided to keep the free shipping minimum at $40 despite the card fee increase.\",\n      \"option\": \"keep\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about courier prices and delivery times, which is unrelated to free shipping minimums or card fees.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about advertising budgets and order counts, which is unrelated to free shipping minimums.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 464,
+    "output": 176
+   }
+  }
+ },
+ "e345e7b53e0e35a5f0c87bb403e246b344c5259563c6870ea472c395aaa39925": {
+  "at": "2026-12-19T12:51:28.754Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"yes\",\n      \"why\": \"The past decision already resolved the exact same question regarding the 6% courier price rise.\",\n      \"option\": \"stay\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision addresses a different topic about card fees and free shipping minimums.\",\n      \"option\": \"\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"partly\",\n      \"why\": \"The past decision relates to switching couriers, but this new question introduces a trade-off with delivery times.\",\n      \"option\": \"\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 459,
+    "output": 180
+   }
+  }
+ },
+ "32421c470bb5d3ddaf67373debac61c0f2d861bb1bcdbc9e2c081004af4b1593": {
+  "at": "2026-12-19T12:51:53.605Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about the retention period for product photos and does not address the file size limit for image uploads.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision deals with handling broken rows in a product import file rather than image upload file size limits.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 433,
+    "output": 117
+   }
+  }
+ },
+ "b489d4adb2c03ad103e717707c1d05be07fa94adff6669ef09fb475346934db3": {
+  "at": "2026-12-19T12:51:58.183Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"yes\",\n      \"why\": \"The past decision already established running the warehouse stock sync hourly.\",\n      \"option\": \"hourly\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"The decision about build minutes is unrelated to warehouse stock sync settings.\",\n      \"option\": \"\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"The decision about product import broken rows does not address the warehouse stock sync frequency.\",\n      \"option\": \"\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 470,
+    "output": 164
+   }
+  }
+ },
+ "75c6368eda88a5e4df6e8e0b20deea0fa5393e33d00330f21f9e07a8653edb34": {
+  "at": "2026-12-19T12:52:02.705Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about build minutes does not address how to speed up the test run.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision regarding search server performance is unrelated to the test run duration.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about pricing cache duration does not relate to test execution speed.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 489,
+    "output": 150
+   }
+  }
+ },
+ "f236a1b81d40ed2bb6eb342684134572a04484abf44164cafa1d9b766d8a1481": {
+  "at": "2026-12-19T12:52:07.418Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about courier prices and delivery times, which is completely unrelated to the cart performance issue.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision deals with switching couriers for next-day delivery, which does not address the slow cart version.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision concerns the rollout strategy for a new gift card page, not reverting a recent cart update.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 447,
+    "output": 168
+   }
+  }
+ },
+ "f8eba5712b576ce7084085fdad41e552fb66c6cfe6d6c6572783a67418ea08d8": {
+  "at": "2026-12-19T12:52:11.781Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"partly\",\n      \"why\": \"The past decision addressed spam on the contact form, whereas the new question concerns spam on the newsletter sign-up.\",\n      \"option\": \"add\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision relates to a software library security fix which is unrelated to spam or newsletter sign-ups.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision relates to warehouse stock synchronization which is unrelated to spam or newsletter sign-ups.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 447,
+    "output": 175
+   }
+  }
+ },
+ "a92f19d950ab330b9f3c43ef3f501d5169ebe058d7f4c79d0bfb041805e6d03d": {
+  "at": "2026-12-19T12:52:16.347Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about paper receipts and does not address dark mode for customers.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about a library security update and does not address adding dark mode.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about holiday box designs and shipment timing, which is unrelated to dark mode.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 415,
+    "output": 155
+   }
+  }
+ },
+ "5309e20ca9dc3fcd414db128dd2b72e46a68af834a1a1611683a0a759ba5dcaf": {
+  "at": "2026-12-19T12:52:20.749Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about releasing a different feature, the gift card page, rather than the faster checkout button.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision deals with rolling back a cart update due to performance issues, which is unrelated to the new release strategy question.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision discusses paying to redirect a parcel's delivery address, which has no connection to releasing the faster checkout button.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 457,
+    "output": 175
+   }
+  }
+ },
+ "a558f678c576904e19894b3446ced27f5a16651ed265106c331bdf75631065a5": {
+  "at": "2026-12-19T12:55:09.136Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"p95\",\n    \"blast radius\"\n  ],\n  \"reason\": \"The card failed because it used unfamiliar technical terms like p95 and blast radius that the person did not know.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 268,
+    "output": 65
+   }
+  }
+ },
+ "a449c53bacd520cabd6ef45806ca5f4cc06b1128499e38759a78240e99a88e84": {
+  "at": "2026-12-19T12:55:13.540Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about adding a puzzle check to the contact form, which is unrelated to courier pricing.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about upgrading a server for the search feature, which is unrelated to switching couriers.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 407,
+    "output": 115
+   }
+  }
+ },
+ "e0879649bed23aef97c0a77f09b301d8a2478003c9d48304ae5d0460ba92b79a": {
+  "at": "2026-12-19T12:55:17.911Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"ttl\"\n  ],\n  \"reason\": \"The card failed because it used the unfamiliar term ttl without explaining it.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 251,
+    "output": 48
+   }
+  }
+ },
+ "a24bad568f4aae53bf92839fb0807bf5af6f0d0d6475d818848290296618f38e": {
+  "at": "2026-12-19T12:55:22.480Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision discusses product photo retention periods and does not address build minutes running out.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision discusses server capacity for search performance and is unrelated to build minutes.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 439,
+    "output": 106
+   }
+  }
+ },
+ "a296019232b4708754c944f7363a3caa94f52357525b75b461c4107139458161": {
+  "at": "2026-12-19T12:55:27.179Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision discusses courier price increases and does not address the free shipping minimum.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about server performance and does not relate to card fees or shipping thresholds.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 417,
+    "output": 107
+   }
+  }
+ },
+ "c78f4a780f9b3da958822041ee1acbcbed95b8f7eebbe260d8cdd22302fb2ee8": {
+  "at": "2026-12-19T12:55:31.756Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about shipping minimums and card fees, which is completely unrelated to a delivery address redirection fee.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision discusses courier price hikes and switching couriers, whereas the new question is about charging a customer to redirect an in-transit parcel.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 389,
+    "output": 125
+   }
+  }
+ },
+ "bd24c7bbbe287bba526404eea60bd285f4790975c0fe071538e325a87c54138d": {
+  "at": "2026-12-19T12:55:36.090Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision is about the free shipping minimum and does not address blocking chargeback cards.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 328,
+    "output": 61
+   }
+  }
+ },
+ "b3f86d0eb8efd7f09bcada41ebf673e2d6bb9e1be68d78295e55a7912903dee4": {
+  "at": "2026-12-19T12:55:40.391Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"chargebacks\",\n    \"dispute\"\n  ],\n  \"reason\": \"The card failed because it used financial terms like chargebacks and dispute that the person found too technical.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 236,
+    "output": 61
+   }
+  }
+ },
+ "70df78e6e56ff6156800d76d4b5b68905dfff49e29ecb3aa95189d0cce87bc6a": {
+  "at": "2026-12-19T12:55:44.997Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"Canary\",\n    \"Rollback\"\n  ],\n  \"reason\": \"The card used technical terms like canary and rollback that the person did not know.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 244,
+    "output": 57
+   }
+  }
+ },
+ "2f1ff0ad59f70c9ddae82d4af11ba61bae5c27affb7793b720cd4aca0b7b83f2": {
+  "at": "2026-12-19T12:55:49.599Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"chargeback\"\n  ],\n  \"reason\": \"The card failed because it used the unfamiliar financial term chargeback which the person found too technical.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 243,
+    "output": 54
+   }
+  }
+ },
+ "70b99f80947f7d5bdd4cfe5ce464b4de3dd4a34416da3336a3aac210fc470d92": {
+  "at": "2026-12-19T12:55:54.277Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"yes\",\n      \"why\": \"The past decision already resolved the exact same question about raising the free shipping minimum to $45 due to increased card fees, choosing to keep it at $40.\",\n      \"option\": \"keep\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about courier prices, which is unrelated to the free shipping minimum and card fees.\",\n      \"option\": \"\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about server performance, which is unrelated to the free shipping minimum and card fees.\",\n      \"option\": \"\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 480,
+    "output": 197
+   }
+  }
+ },
+ "ce2a1e8b8584c2fcffa747df6f2182e402854b1cbd918acd8ef729ca1ba62e29": {
+  "at": "2026-12-19T12:55:58.716Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision deals with courier prices and does not answer the cart performance issue.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about a release strategy for a gift card page rather than rolling back a slow cart.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision discusses card fees and shipping minimums, which is unrelated to cart speed issues.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 454,
+    "output": 160
+   }
+  }
+ },
+ "6da267ca10e6f10366e55a1409e4e75496315f1755c0478e85a46d4fe5d4d7fb": {
+  "at": "2026-12-19T12:56:03.244Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"It discusses price increases which are not part of the current question about next-day delivery at the same price.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"It relates to shipping minimums and card fees rather than courier services.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"It addresses server performance rather than delivery options.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 467,
+    "output": 148
+   }
+  }
+ },
+ "44a43b7e1246cee10c095fc4f64d79eeb75dd5bd0c846d7ee0ba112fb923ab0a": {
+  "at": "2026-12-19T12:56:07.540Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision addresses a cart performance issue rather than a library security fix.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision focuses on releasing a gift card page rather than updating a library for security.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 395,
+    "output": 106
+   }
+  }
+ },
+ "630154fe9750c6f5e14c102f3a796c002d4e298db6b5834200fe8417c22eca09": {
+  "at": "2026-12-19T12:56:12.076Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This decision is about a security update for a library and does not answer the question about dark mode.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This decision concerns the release strategy for the gift card page rather than scheduling dark mode.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This decision addresses courier switching and has no relation to adding dark mode.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 432,
+    "output": 154
+   }
+  }
+ },
+ "b7192267648588310d162ba7317a467f29f296efdb29595643b8022da0e238f2": {
+  "at": "2026-12-19T12:56:16.602Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"Past decision d1 concerns a courier switch and next-day delivery, which is unrelated to adding paper receipts.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"Past decision d2 concerns shipping minimums and card fees, which does not address paper receipts.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"Past decision d3 concerns reordering coffee filters, which is unrelated to customer paper receipt requests.\"}]}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 452,
+    "output": 103
+   }
+  }
+ },
+ "b7991076604ab8c92bc94d1cff997fd3c860eda168de142aed6fb9a1d3cdca9e": {
+  "at": "2026-12-19T12:56:21.189Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"partly\",\n      \"why\": \"It relates to choosing a cautious rollout versus a full release, but the new question specifically concerns test codes for a discount tool.\",\n      \"option\": \"one\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"It deals with adding paper receipts to orders and is unrelated to discount codes.\",\n      \"option\": \"\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"It focuses on speeding up test runs and does not address the rollout strategy for discount codes.\",\n      \"option\": \"\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 429,
+    "output": 182
+   }
+  }
+ },
+ "58efce750cf9c0167b88112a6372d49b566e0102c4e9e23126a9a64223c28acd": {
+  "at": "2026-12-19T12:56:25.538Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"AOV\"\n  ],\n  \"reason\": \"The card failed because it used the unfamiliar acronym AOV which the person did not understand.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 248,
+    "output": 53
+   }
+  }
+ },
+ "ce1289b5a77f9819ca4938778cb110c6f78bef989d89dfdea4501231ded1e759": {
+  "at": "2026-12-19T12:58:17.148Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"ttl\"\n  ],\n  \"reason\": \"The card used the unfamiliar term ttl which the person did not know.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 247,
+    "output": 48
+   }
+  }
+ },
+ "42f35f72dbffd59f49a722082e950d3a5627b72442ca395ff757fad8327b320b": {
+  "at": "2026-12-19T12:58:21.634Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision discusses warehouse stock sync frequency rather than build minutes running out.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision addresses the retention time of product photos rather than build minutes running out.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 422,
+    "output": 106
+   }
+  }
+ },
+ "1627da9329c3dfb0abbe71a59bfc33f22d150ac51d96bfb2aea76d970fc823c8": {
+  "at": "2026-12-19T12:58:26.072Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"too_many_options\",\n  \"words\": [],\n  \"reason\": \"The card provided too many options for the person to easily process and decide.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 260,
+    "output": 42
+   }
+  }
+ },
+ "3201ba5bb5021565c1b4b8878dae0e7573a6c234295b179445fac69a9b7df499": {
+  "at": "2026-12-19T12:58:30.541Z",
+  "reply": {
+   "text": "{\"verdicts\": [{\"id\": \"d1\", \"verdict\": \"no\", \"why\": \"The past decision about courier prices does not address the free shipping minimum and card fees.\"}]}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 339,
+    "output": 40
+   }
+  }
+ },
+ "ef444b4a34b4e3c5f541a8ab96636fc68ac100a8b6b21c7de414f756dd8c100b": {
+  "at": "2026-12-19T12:58:35.066Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"chargebacks\",\n    \"dispute\"\n  ],\n  \"reason\": \"The card failed because it used financial terms like chargebacks and dispute that the person did not know.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 240,
+    "output": 61
+   }
+  }
+ },
+ "2b4ffbf06c8648fd587f86891f3840f45f759dd23b200e770610c0234e454191": {
+  "at": "2026-12-19T12:58:39.496Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"p95\",\n    \"blast radius\"\n  ],\n  \"reason\": \"The card failed because it used technical terms like p95 and blast radius that the person did not know.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 272,
+    "output": 64
+   }
+  }
+ },
+ "32e4e86a2f52fba2d46504d7c64155328eab682e64edab9562bf3b5dcea524d5": {
+  "at": "2026-12-19T12:58:44.028Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"Canary\",\n    \"Rollback\"\n  ],\n  \"reason\": \"The card failed because it used technical terms like canary and rollback that the person did not know.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 240,
+    "output": 60
+   }
+  }
+ },
+ "52f14eafdfe61f40073ffb22fe5ec432c81c830994c6dab0d2521375bd10a1ec": {
+  "at": "2026-12-19T12:58:48.660Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision about coffee filters is unrelated to the advertising budget.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"The past decision about redirecting a parcel does not address advertising costs.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"The past decision about courier price increases is unrelated to the current question about ad budgets.\"}]}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 449,
+    "output": 87
+   }
+  }
+ },
+ "0869e55ad66882fd7bdabbbf41ab1c5609e69c8c1cdaf2c0ecfeda91e015a5ba": {
+  "at": "2026-12-19T12:58:53.273Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"partly\",\n      \"why\": \"Although it concerns adding a puzzle check against spam, the previous decision addressed the contact form while the new question is about the newsletter sign-up.\",\n      \"option\": \"add\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision deals with warehouse stock sync frequency and is unrelated to spam or puzzle checks.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision addresses delivery address redirection costs and is unrelated to website spam.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 455,
+    "output": 174
+   }
+  }
+ },
+ "26cd727684100c9708fc410e4eee3cf95b1a20e1e4c613bd1d05026132e13498": {
+  "at": "2026-12-19T12:58:57.569Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"chargeback\"\n  ],\n  \"reason\": \"The card failed because it used the unfamiliar word chargeback which the user did not understand.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 245,
+    "output": 53
+   }
+  }
+ },
+ "03fc13727c2ffb9db19839356b8c70f8e1d5d758e81ce561dfc756bb525489e9": {
+  "at": "2026-12-19T12:59:02.315Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"partly\",\n      \"why\": \"It shows a preference for a cautious staged rollout instead of a full release, but it applies to a different feature and context.\",\n      \"option\": \"one\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"It addresses test execution speed rather than the rollout strategy for a discount code tool.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 377,
+    "output": 123
+   }
+  }
+ },
+ "690a7f42ba9b76d021b6fd13eb332dcd020c2a21ca7440f51f414a08b2ec190e": {
+  "at": "2026-12-19T12:59:06.670Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about shipping minimums rather than gift wrap.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision discusses gift card page release strategies instead of free gift wrap.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision covers discount code rollout options rather than gift wrap.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 452,
+    "output": 144
+   }
+  }
+ },
+ "8d252ff34cb25df68fc62f3991eb83ead4a1a8536fa4252f884e09dee8ed4922": {
+  "at": "2026-12-19T12:59:11.061Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"AOV\"\n  ],\n  \"reason\": \"The card failed because it used the unfamiliar industry term AOV without explaining it.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 244,
+    "output": 51
+   }
+  }
+ },
+ "f1eee835155811f6bceb5aa4b4c235fe2edc3a4553858872ccdb73b866bae58a": {
+  "at": "2026-12-19T12:59:15.778Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This decision is about a courier switch and does not address paper receipts.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This decision addresses holiday box designs rather than paper receipts for orders.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision deals with card fees and shipping minimums, not paper receipts.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 443,
+    "output": 146
+   }
+  }
+ },
+ "2e486f412709483e73188641df5e3d4d018d69a7d4736584048b326ad40f4f03": {
+  "at": "2026-12-19T13:00:43.000Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"chargebacks\"\n  ],\n  \"reason\": \"The card failed because it used the unfamiliar word chargebacks which the user did not understand.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 234,
+    "output": 53
+   }
+  }
+ },
+ "bd7eb22abb96929ff07818e8ef9d03a7c166ebd643cd7a706495c2ab679d620b": {
+  "at": "2026-12-19T13:00:47.328Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision is about blocking a specific fraudulent card, which is unrelated to raising the free shipping minimum due to card fee increases.\"}]}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 336,
+    "output": 43
+   }
+  }
+ },
+ "bceea6b6ccc50b309c603f0bef6b5c7bda421201eb2dc337ad577b985cb36009": {
+  "at": "2026-12-19T13:00:51.887Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"p95\"\n  ],\n  \"reason\": \"The card failed because it used the unfamiliar term p95 which the person did not understand.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 267,
+    "output": 55
+   }
+  }
+ },
+ "395a22dbfdbb7ef0dc4cb0d0536f2efdabd3adaf1c65ec57a4159defde6119a5": {
+  "at": "2026-12-19T13:00:56.300Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"blast radius\"\n  ],\n  \"reason\": \"The card failed because it used the unfamiliar term blast radius which the person did not know.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 282,
+    "output": 53
+   }
+  }
+ },
+ "5bf5f8f62ef0674b700c41b9e64144e46e2ec0062c5cdff500024b0d91f12af7": {
+  "at": "2026-12-19T13:01:00.897Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision concerns credit card fees and shipping minimums, which is unrelated to courier pricing.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"The past decision is about server performance and costs, which does not answer the question about switching couriers.\"}]}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 414,
+    "output": 70
+   }
+  }
+ },
+ "019f1520e8fb35caebc3ca10cfbb8b307b40bcc1871fc3f37b091870705a2736": {
+  "at": "2026-12-19T13:01:05.360Z",
+  "reply": {
+   "text": "{\"verdicts\": [{\"id\": \"d1\", \"verdict\": \"no\", \"why\": \"The past decision concerns search server performance rather than build minutes running out.\"}]}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 363,
+    "output": 37
+   }
+  }
+ },
+ "7ce1db93929a43fabef19a56caa88aa81c05e36dff532bfcafacb9005350253f": {
+  "at": "2026-12-19T13:01:09.824Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"too_many_options\",\n  \"words\": [],\n  \"reason\": \"The card presented too many choices for the person to easily decide.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 258,
+    "output": 40
+   }
+  }
+ },
+ "f2994cb56fe7af82f7e888b25c686d7741eab803f18192da95030090c38caa9d": {
+  "at": "2026-12-19T13:01:35.567Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about build minutes is completely unrelated to product photo retention time.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision regarding coffee filter reordering does not address the product photo time-to-live setting.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 392,
+    "output": 109
+   }
+  }
+ },
+ "13975be17e970b06fd416a2130815e032251ba4fe7ede51bd92ec0be58b61a6f": {
+  "at": "2026-12-19T13:01:39.991Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"ttl\"\n  ],\n  \"reason\": \"The card failed because it used the unfamiliar technical term ttl which confused the person.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 254,
+    "output": 50
+   }
+  }
+ },
+ "9069bc6bdf52e069d1663cb47e5aa66f46ac5a8238c1dc722a770adc99917da3": {
+  "at": "2026-12-19T13:01:44.288Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"Canary\"\n  ],\n  \"reason\": \"The card failed because it used the unfamiliar word canary without explaining what it means.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 241,
+    "output": 51
+   }
+  }
+ },
+ "00583c1c6bde7e998230448699efd9b56b7c9b6b9c652541fd0ae5507bb58680": {
+  "at": "2026-12-19T13:01:48.876Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"rollback\"\n  ],\n  \"reason\": \"The card failed because the person did not know the word rollback.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 237,
+    "output": 48
+   }
+  }
+ },
+ "6b4dc6da2005516f1a7c7f2e5a75c8618c00f256bb99c5f394f9ea94a77c34cf": {
+  "at": "2026-12-19T13:02:14.146Z",
+  "reply": {
+   "text": "{\"verdicts\":[{\"id\":\"d1\",\"verdict\":\"no\",\"why\":\"The past decision is about buying build minutes, which is unrelated to test run speed optimization.\"},{\"id\":\"d2\",\"verdict\":\"no\",\"why\":\"The past decision addresses server upgrades for search performance rather than test execution speed.\"},{\"id\":\"d3\",\"verdict\":\"no\",\"why\":\"The past decision discusses stock sync frequency rather than test run speed.\"}]}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 472,
+    "output": 89
+   }
+  }
+ },
+ "21a8aad0fdeaeea093353b2fc619a68e08b733424579390ad59042f89e94d20e": {
+  "at": "2026-12-19T13:02:18.757Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"yes\",\n      \"why\": \"The past decision already resolved the exact same question regarding the 6% courier price rise.\",\n      \"option\": \"stay\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision deals with card fees and a shipping minimum, which is unrelated to courier prices.\",\n      \"option\": \"\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision deals with redirecting an individual parcel, which is unrelated to switching couriers.\",\n      \"option\": \"\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 458,
+    "output": 179
+   }
+  }
+ },
+ "38ecba792e30b71486b807632688320cfca396541db88d67dc4b19cb530ee425": {
+  "at": "2026-12-19T13:02:23.129Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"AOV\"\n  ],\n  \"reason\": \"The card failed because it used the unfamiliar acronym AOV without explaining it.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 246,
+    "output": 50
+   }
+  }
+ },
+ "861cc129f85eca7384f23959ded26fa1b693c985c06bd0000bb6cef6a86d1a43": {
+  "at": "2026-12-19T13:02:27.669Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about holiday box design is unrelated to adding dark mode.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about releasing the gift card page does not answer the question of when to add dark mode.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about adding a puzzle check to the newsletter sign-up is unrelated to implementing dark mode.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 442,
+    "output": 160
+   }
+  }
+ },
+ "db9522afca1e1abe279e3a907b2e85c701c0b3bb34d6a4aa5815df355be965df": {
+  "at": "2026-12-19T13:02:32.388Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about product photo cache duration does not answer the question about holiday sale price cache time.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision regarding ad budget does not relate to shortening the price cache time.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about reordering coffee filters is unrelated to holiday sale price TTL.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 481,
+    "output": 155
+   }
+  }
+ },
+ "a92dca6ed92b06b668a9ab04b795bba3904d4a3dc072b9ac7973467427c2e339": {
+  "at": "2026-12-19T13:02:36.707Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"partly\",\n      \"why\": \"The past decision involved two chargebacks while the new question asks about a single chargeback.\",\n      \"option\": \"block\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"It discusses gift wrap options which are unrelated to card chargebacks.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"It concerns paper receipts in boxes rather than blocking cards for chargebacks.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 421,
+    "output": 157
+   }
+  }
+ },
+ "7e982b646d1c0040056ed4710eac4ad00e3ceb2fa5dd9880273c96856a0953c3": {
+  "at": "2026-12-19T13:02:40.952Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"unfamiliar_words\",\n  \"words\": [\n    \"chargeback\"\n  ],\n  \"reason\": \"The card failed because it used the word chargeback which the person did not know.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 241,
+    "output": 52
+   }
+  }
+ },
+ "61865892cb42e8b4b872bb6bd23058ae2b2db88f0a2d1b202688e78958ee1aa3": {
+  "at": "2026-12-19T13:04:10.072Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision discusses build minutes and costs, which is completely unrelated to product photo retention time.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 332,
+    "output": 62
+   }
+  }
+ },
+ "be1f56aa625fc4bea797ca7050b5da46e2ebe4055353c193dd65e75e070988a5": {
+  "at": "2026-12-19T13:04:14.436Z",
+  "reply": {
+   "text": "{\"verdicts\": [{\"id\": \"d1\", \"verdict\": \"no\", \"why\": \"The past decision concerns raising the free shipping minimum due to card fees, which is unrelated to switching couriers because of a price hike.\"}]}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 336,
+    "output": 50
+   }
+  }
+ },
+ "9b8614505356bc5c3fc7dff8b7a85f3812a7082e90fe435824ddd7faa80a92f7": {
+  "at": "2026-12-19T13:04:19.166Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision deals with shipping minimums and does not address coffee filter inventory.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision concerns courier price hikes and is unrelated to coffee filter reordering.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about blocking a specific credit card and has nothing to do with inventory levels.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 446,
+    "output": 154
+   }
+  }
+ },
+ "9c6c3a0361c5acb2efe00945f667dd2af7da29383c747499701e847c1f34dd1d": {
+  "at": "2026-12-19T13:04:23.732Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about shipping minimums and card fees, which is completely unrelated to a delivery address redirection.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision deals with inventory reordering of coffee filters and does not address parcel redirection fees.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision covers switching couriers due to price increases rather than a specific customer request to change a delivery address.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 449,
+    "output": 167
+   }
+  }
+ },
+ "5338ee38a3999cef0bf4c75df949379b49b95258ac7b5021b447ed981df98335": {
+  "at": "2026-12-19T13:04:27.975Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision is about a gift card page release strategy, whereas the new question concerns the rollout of a discount code tool.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 326,
+    "output": 68
+   }
+  }
+ },
+ "e725c212332ec8032375e2e7e2e5a9521d0230cf799230214ce5ece3ecda6aac": {
+  "at": "2026-12-19T13:04:32.540Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This decision is about plain holiday boxes and does not address paper receipts.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This decision discusses card fees and free shipping minimums instead of paper receipts.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This decision focuses on advertising budgets and order counts rather than adding paper receipts.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 447,
+    "output": 147
+   }
+  }
+ },
+ "aa591fa447d8d2c4812fbc5d4e7c65dc2027b4186d6df7b05f67ffe46a66e63d": {
+  "at": "2026-12-19T13:04:37.173Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"Past decision d1 deals with a price increase rather than next-day delivery benefits.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"Past decision d2 is about card fees and shipping minimums, which is unrelated to the courier.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"Past decision d3 focuses on advertising budget and order counts rather than courier services.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 451,
+    "output": 156
+   }
+  }
+ },
+ "181c557957d7a001f4a3c11adc986f26e84946ae73327df4cb7dd34cf73e6a5f": {
+  "at": "2026-12-19T13:04:41.774Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"partly\",\n      \"why\": \"The past decision involved two chargebacks, whereas the new question involves only a single chargeback, representing a different scale of risk.\",\n      \"option\": \"block\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"The decision about paper receipts is completely unrelated to blocking a card with a chargeback.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"The decision about reordering coffee filters is completely unrelated to blocking a credit card.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 429,
+    "output": 171
+   }
+  }
+ },
+ "25fe18352a6b3006eba4f71631c2b1f5aded909ddcef6305970a40fb04d5b034": {
+  "at": "2026-12-19T13:05:49.557Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"too_many_options\",\n  \"words\": [],\n  \"reason\": \"The card failed because there were too_many_options presented to the user.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 269,
+    "output": 43
+   }
+  }
+ },
+ "714aa1f6f719a1b64abedddc21f67a576b6b2cb0867b5b6efbcf45c39eff4bbe": {
+  "at": "2026-12-19T13:05:54.243Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision discusses product photo retention periods and does not address build minutes.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision addresses handling broken product import rows rather than build minute limits.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 431,
+    "output": 103
+   }
+  }
+ },
+ "3f8ac2ad887402bc4dc4f12d8d49c0dd0a842fb06ae3b8beb2b7a010dee2ede7": {
+  "at": "2026-12-19T13:05:58.662Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about redirecting a parcel for a customer and has no relation to switching couriers due to a price increase.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision deals with adding a spam puzzle to the contact form and does not address courier pricing.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 386,
+    "output": 119
+   }
+  }
+ },
+ "281d35b856dc2edc6d0726df72589dc6972d96492ee4830322d4f710c7ec4408": {
+  "at": "2026-12-19T13:06:03.166Z",
+  "reply": {
+   "text": "{\"verdicts\": [{\"id\": \"d1\", \"verdict\": \"no\", \"why\": \"The past decision about build minutes is unrelated to the search server performance.\"}, {\"id\": \"d2\", \"verdict\": \"no\", \"why\": \"The past decision about importing product rows does not address server infrastructure or search speed.\"}, {\"id\": \"d3\", \"verdict\": \"no\", \"why\": \"The past decision about photo retention duration is different from upgrading the search server.\"}]}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 498,
+    "output": 104
+   }
+  }
+ },
+ "e7e8f7328b7e51b85f6592fc66b0a355206e7aa1c871063001828503c8857090": {
+  "at": "2026-12-19T13:06:07.675Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"It discusses shipping minimums and card fees, which are unrelated to gift wrap and average order value.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"It concerns the release strategy for a gift card page, which has no connection to free gift wrap and AOV.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 392,
+    "output": 116
+   }
+  }
+ },
+ "323eca7bdab3e9df3690048109f27822fa5a21063de70da9d25c8e584613793c": {
+  "at": "2026-12-19T13:06:12.235Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision concerns the release of a gift card page rather than holiday box designs.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision addresses card fees and shipping minimums instead of shipment delays and plain packaging.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision discusses free gift wrap metrics rather than delayed holiday boxes.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 442,
+    "output": 152
+   }
+  }
+ },
+ "23e1ff3be5b6ff710cd568fd2e3a46355a26a2b542075112ba19727b3cb77bf3": {
+  "at": "2026-12-19T13:06:37.398Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about a security fix update and does not address adding dark mode.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision deals with shipping holiday boxes in plain boxes and is unrelated to dark mode.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision addresses the release strategy for the gift card page rather than scheduling dark mode.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 425,
+    "output": 156
+   }
+  }
+ },
+ "6ace62e97cca998b3cb7fd96cd8a79410771704dd2f159297f9219ea95326cd1": {
+  "at": "2026-12-19T13:06:41.834Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"partly\",\n      \"why\": \"It relates to a gradual rollout strategy, but the current question specifically concerns starting with one test code versus all codes for the discount code tool.\",\n      \"option\": \"one\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"It discusses test execution speed and parallel running rather than code rollout scope.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"It concerns keeping free gift wrap based on order size metrics instead of release scope for discount codes.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 429,
+    "output": 173
+   }
+  }
+ },
+ "252b31523ff602d72b01058d75f7c62cb73a511ac4102e4d7f40dc9486bf1fc7": {
+  "at": "2026-12-19T13:07:50.112Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about blocking a bank-forced refund card is unrelated to coffee filter inventory.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision regarding warehouse stock sync frequency is unrelated to reordering coffee filters.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about shortening product photo retention duration is unrelated to coffee filter inventory levels.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 464,
+    "output": 154
+   }
+  }
+ },
+ "b85c3ab66f15b1cd3fd2117c4f34c643cead0798bef1a1efc5dc4104e7f5dce5": {
+  "at": "2026-12-19T13:07:54.307Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision regards inventory management for coffee filters and is completely unrelated to a delivery address redirection.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 330,
+    "output": 62
+   }
+  }
+ },
+ "afaf943944d5ca137a992af68dcb2a69d4b78d08e165f7688ce30fdb811e2ae1": {
+  "at": "2026-12-19T13:07:59.021Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"It discusses build minutes rather than server performance for search.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"It concerns warehouse stock sync frequency rather than search server upgrades.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"It addresses photo retention duration instead of moving search to a bigger server.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 489,
+    "output": 140
+   }
+  }
+ },
+ "82c08fc1780c1a4d39aedeca2be424c0ac73136805e2682f1e2579cfdbc7ec1f": {
+  "at": "2026-12-19T13:08:03.499Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This decision is about a customer address change fee and does not address courier price increases or switching couriers.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This decision is about reordering coffee filters and does not relate to courier services.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This decision is about adding a puzzle check to the contact form to stop spam and is unrelated to courier pricing or options.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 446,
+    "output": 164
+   }
+  }
+ },
+ "94bf6da5d95ceda8fa24b35cd0b7b38b449632395bbd88d887b97169418efdc5": {
+  "at": "2026-12-19T13:08:08.319Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about redirecting a parcel and does not relate to card fees or shipping minimums.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about reordering coffee filters and has nothing to do with free shipping thresholds.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision addresses a courier price increase rather than card fees and shipping minimums.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 456,
+    "output": 160
+   }
+  }
+ },
+ "aeb0b6b9352341f4e708c10c9145adc10894c174e8572bbba911bfb9daf1adc7": {
+  "at": "2026-12-19T13:08:12.496Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about shipping minimums and card fees, which is completely unrelated to paper receipts.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision addresses reordering coffee filters, which has no connection to paper receipts in orders.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision deals with courier price changes and switching providers, which does not relate to including paper receipts.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 448,
+    "output": 163
+   }
+  }
+ },
+ "d5934786332cc903d989f88c0d0be97703178dd9deb006f98576d604950f1a6a": {
+  "at": "2026-12-19T13:08:16.973Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about reordering coffee filters and does not relate to advertising budgets.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about redirecting a parcel address and does not relate to advertising budgets.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about adjusting the free shipping minimum due to card fees and does not relate to advertising budgets.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 460,
+    "output": 160
+   }
+  }
+ },
+ "e1cec3ff6ae1dc7609c8eccd12d18d691489143138d71ad7ec3928ba3c074ce4": {
+  "at": "2026-12-19T13:09:18.907Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision concerns running out of build minutes and does not address stock synchronization frequency.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 329,
+    "output": 60
+   }
+  }
+ },
+ "5c1654e212412dc9cdde9c7c6f652c17a7e300b89334bceb9d087fa6c1fa20dc": {
+  "at": "2026-12-19T13:09:23.696Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about redirecting a customer parcel delivery address and does not relate to coffee filter inventory.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision deals with warehouse stock sync frequency and server calls rather than ordering coffee filters.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about server performance for search on Monday mornings and has nothing to do with buying coffee filters.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 472,
+    "output": 164
+   }
+  }
+ },
+ "b35024c75dbe9b2849b7f11e4750eb3480b1e8c71eb3d017b1cda10fab375360": {
+  "at": "2026-12-19T13:09:27.844Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision deals with delivery address redirection fees and is completely unrelated to shipping minimums and card fees.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about reordering coffee filters and has nothing to do with raising free shipping minimums.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision concerns server migration costs and performance, which is unrelated to card fees and shipping thresholds.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 480,
+    "output": 165
+   }
+  }
+ },
+ "19fbc22ba12362771a3f738aec672fabe576116a58645c8996e7a02dffe0a203": {
+  "at": "2026-12-19T13:09:32.869Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"It addresses a redirection fee for a single parcel rather than a general courier price increase.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"It concerns inventory reordering quantities rather than courier services and pricing.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"partly\",\n      \"why\": \"It deals with rising business costs similar to the price hike, but applies to card fees and shipping minimums rather than choosing a courier.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 453,
+    "output": 161
+   }
+  }
+ },
+ "e9f11564a72d97665727a734a1907947f9707b4a6557555353dbe539427b719c": {
+  "at": "2026-12-19T13:09:37.244Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about build minutes and does not answer the question about product photo TTL.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about warehouse stock sync frequency and does not answer the question about product photo TTL.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about coffee filter reorders and does not answer the question about product photo TTL.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 453,
+    "output": 161
+   }
+  }
+ },
+ "5f452a6b7162636b4236f314ae271d4ed14a3a704180fcdbf00745895ed432bb": {
+  "at": "2026-12-19T13:09:41.582Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"partly\",\n      \"why\": \"It relates to choosing a staged rollout versus a full release, but the current context is about discount codes rather than the gift card page.\",\n      \"option\": \"one\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"It is about speeding up test runs rather than releasing a tool.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"It concerns updating a security library rather than rolling out a discount code tool.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 426,
+    "output": 167
+   }
+  }
+ },
+ "709d07beb7ed2af61b2e3d9840b73c314647fda89e1444a939f0f33ea99693db": {
+  "at": "2026-12-19T13:10:31.188Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about stock synchronization is entirely unrelated to the search server performance issue.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about product photo retention periods does not address the search server upgrade question.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 435,
+    "output": 106
+   }
+  }
+ },
+ "04b769a15d480a623b38442215a9a797988018aa15865867f2c3eec573f5a6b7": {
+  "at": "2026-12-19T13:10:36.064Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about redirecting a parcel address change and is completely unrelated to coffee filter inventory.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision deals with blocking a credit card due to bank-forced refunds and has nothing to do with coffee filters.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision discusses warehouse stock sync frequency and does not decide on reordering coffee filter stock quantities.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 445,
+    "output": 167
+   }
+  }
+ },
+ "eccb65bc614b2508835a1985e450d1013facc93fc2c5c525bd2512bfac282d1d": {
+  "at": "2026-12-19T13:10:40.530Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about redirecting a parcel does not answer the new question about switching couriers due to price increases.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about reordering coffee filters is unrelated to choosing a courier.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about server capacity does not address courier services and delivery pricing.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 466,
+    "output": 156
+   }
+  }
+ },
+ "6102a8f9d556bde47f3c4b6ffa2c4d2cb74ff3b94e3d34bfd4b9edfefdd1bb46": {
+  "at": "2026-12-19T13:11:04.851Z",
+  "reply": {
+   "text": "{\n  \"cause\": \"too_many_options\",\n  \"words\": [],\n  \"reason\": \"The card provided too many options for the person to easily decide between.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 275,
+    "output": 41
+   }
+  }
+ },
+ "13f1310ba3c11d1f9275878690d8cab02f7e27f3c56f0c456029de291768ea6c": {
+  "at": "2026-12-19T13:11:10.155Z",
+  "reply": {
+   "text": "{\"verdicts\": [{\"id\": \"d1\", \"verdict\": \"no\", \"why\": \"The past decision concerns stock synchronization frequency, which is unrelated to build minutes running out.\"}, {\"id\": \"d2\", \"verdict\": \"no\", \"why\": \"The past decision addresses product photo retention periods rather than build infrastructure limitations.\"}, {\"id\": \"d3\", \"verdict\": \"no\", \"why\": \"The past decision is about handling broken rows in a product import file, not running out of build minutes.\"}]}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 492,
+    "output": 111
+   }
+  }
+ },
+ "3db361883f428a79346ab2fd6ff620aa02fff59974b8c228c33d119e3eab5d23": {
+  "at": "2026-12-19T13:11:14.401Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision discusses switching couriers and is unrelated to adding paper receipts.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision addresses card fees and the free shipping minimum, which is unrelated to paper receipts.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision concerns advertising budgets and expected orders rather than order packing materials.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 454,
+    "output": 152
+   }
+  }
+ },
+ "009e1fd96e82dabaab6d55ea4b543b639a5cf3125381bd73c73b5fcc988b7821": {
+  "at": "2026-12-19T13:11:18.888Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about paper receipts is entirely unrelated to adding dark mode.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"partly\",\n      \"why\": \"The past decision mentions the gift card page, but the new question asks about prioritizing dark mode over it.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about adding a puzzle check to the newsletter is unrelated to adding dark mode.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 443,
+    "output": 157
+   }
+  }
+ },
+ "5b0f8804bf3e05f5c138b1c6c06fb6924ff23ab02994b658e739620f27e565c7": {
+  "at": "2026-12-19T13:12:46.603Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision concerns warehouse stock synchronization frequency, which is completely unrelated to courier prices or switching couriers.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 332,
+    "output": 64
+   }
+  }
+ },
+ "c4d57a8f1b197e1d7f13ff1888a7111c71c9d93d2956df16e660ff59c96023ec": {
+  "at": "2026-12-19T13:12:51.197Z",
+  "reply": {
+   "text": "{\"verdicts\": [{\"id\": \"d1\", \"verdict\": \"no\", \"why\": \"The past decision concerns courier pricing and does not address coffee filter inventory or reordering.\"}, {\"id\": \"d2\", \"verdict\": \"no\", \"why\": \"The past decision addresses warehouse stock synchronization frequency rather than coffee filter reorder quantities.\"}]}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 391,
+    "output": 74
+   }
+  }
+ },
+ "a0521c21a19819385a103e3e652b50752da1792810241f6694d6b9e5fde157cf": {
+  "at": "2026-12-19T13:12:55.648Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision concerns coffee filters and stock reordering, which is unrelated to a parcel delivery address change.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision addresses switching couriers due to price increases, which does not answer the question about redirecting a specific parcel.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 384,
+    "output": 119
+   }
+  }
+ },
+ "23161f8c3e6109356b75d0a763d4d3d2e7d2fac890ce009992bf99c3afff011e": {
+  "at": "2026-12-19T13:13:00.034Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about stock sync frequency is unrelated to product photo retention time.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about reordering coffee filters is unrelated to product photo retention time.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 399,
+    "output": 104
+   }
+  }
+ },
+ "190fc0b3aed13c2301352f073a0ca95986f6f1e1b8700aabd236229e1c85bdc8": {
+  "at": "2026-12-19T13:13:04.684Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about importing product files and does not address server performance for search.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision deals with warehouse stock sync frequency rather than search server capacity.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"This past decision is about the retention period for product photos rather than upgrading server hardware for search performance.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 505,
+    "output": 155
+   }
+  }
+ },
+ "5a734ae79bcc20e7bb126257122a64195e7a5524ebf7fdfaaeb50e6be25361d4": {
+  "at": "2026-12-19T13:13:09.927Z",
+  "reply": {
+   "text": "{\n  \"verdicts\": [\n    {\n      \"id\": \"d1\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about the gift card page release strategy does not address the question of adding dark mode this month.\"\n    },\n    {\n      \"id\": \"d2\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision regarding switching couriers is unrelated to the feature request for dark mode.\"\n    },\n    {\n      \"id\": \"d3\",\n      \"verdict\": \"no\",\n      \"why\": \"The past decision about purchasing build minutes does not contain any information about prioritizing dark mode or the gift card page.\"\n    }\n  ]\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 437,
+    "output": 164
+   }
+  }
+ },
+ "8e3f53d5a824b4e01bc6b917f8cfcf93200a11834a88884e4d84af30901bb112": {
+  "at": "2026-12-19T13:13:13.623Z",
+  "reply": {
+   "text": "{\"verdicts\": [{\"id\": \"d1\", \"verdict\": \"yes\", \"why\": \"The team already decided to keep the minimum at $40 for the same card fee increase.\", \"option\": \"keep\"}, {\"id\": \"d2\", \"verdict\": \"no\", \"why\": \"It concerns a courier price increase rather than shipping minimums.\", \"option\": \"\"}, {\"id\": \"d3\", \"verdict\": \"no\", \"why\": \"It is about shortening the duration saved results are kept, not shipping minimums.\", \"option\": \"\"}]}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 480,
+    "output": 121
+   }
+  }
+ }
+}

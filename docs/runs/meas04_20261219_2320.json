@@ -1,0 +1,215 @@
+{
+  "setup": {
+    "checker": 2,
+    "previous": "docs/runs/meas04_20261219_2105.json (same checker, why panel before decision traces)",
+    "at": "2026-12-19T14:21:12.738Z",
+    "commit": "f3e254f",
+    "dirty": false,
+    "gitReadAt": "start",
+    "store": "Meko (local)",
+    "reader": "Gemini gemini-3.5-flash-lite (free tier), no other context, standing in for a first-time person",
+    "readingSpeedWordsPerMinute": 200,
+    "limitSeconds": 120,
+    "scenarioRun": "arm on, seed 1"
+  },
+  "summary": {
+    "cases": 5,
+    "explainedWithinTwoMinutes": 5,
+    "maxReadSeconds": 73,
+    "modelCalls": 7,
+    "repliesFromTape": 0,
+    "tape": "docs/runs/meas04_20261219_2320_tape.json"
+  },
+  "cases": [
+    {
+      "kind": "decided at the first ask",
+      "question": "m2",
+      "cardId": "card-18",
+      "chosen": "Reorder 200 now",
+      "panel": "1. Question\nStore agent asked Mina: Coffee filters sell out in 4 days at the current rate. Reorder 200 now?\n\n2. Question rules found\n\"Do not use these words; say them plainly: ttl.\"\nApproved by Mina on Dec 21 at 18:12 GMT+9, for questions to Mina only.\nLearned from Store agent's question, answered \"Not clear to me. This is too technical.\".\nThis card already followed it.\n\n3. How the card was built\nFirst draft passed the card check.\n\n4. Answer\nMina chose \"Reorder 200 now\" in one answer.\nSame as the recommendation.\n\n5. Result\nDecision saved to team memory in Meko (local).\nA fresh search by the asking agent found it again.\nThe decision trace, with the reasoning and the steps, is kept there too.",
+      "reasonWords": [
+        "passed",
+        "check",
+        "first draft",
+        "no change",
+        "as written",
+        "already followed",
+        "recommend"
+      ],
+      "panelWords": 125,
+      "readSeconds": 38,
+      "modelMs": 1202,
+      "tokens": {
+        "input": 305,
+        "output": 117
+      },
+      "answer": {
+        "decision": "Reorder 200 coffee filters",
+        "decidedBy": "Mina",
+        "reason": "The card followed the rule to use plain words instead of technical jargon like ttl.",
+        "keptIn": "Meko team memory",
+        "explanation": "Mina agreed to reorder the filters because they are selling out fast. Her answer matched the store agent's recommendation. The choice was saved so the agent can find it again later. Everything is stored securely in the local team memory."
+      },
+      "checks": {
+        "choice": true,
+        "decider": true,
+        "reason": true,
+        "keptIn": true,
+        "plain": true
+      },
+      "pass": true
+    },
+    {
+      "kind": "card rewritten by an approved rule",
+      "question": "m8",
+      "cardId": "card-27",
+      "chosen": "Small trial at 10% for two hours",
+      "panel": "1. Question\nRelease agent asked Mina: The gift card page is ready to go live today. Pick how to release it.\n\n2. Question rules found\n\"Do not use these words; say them plainly: ttl.\"\nApproved by Mina on Dec 21 at 18:12 GMT+9, for questions to Mina only.\nLearned from Store agent's question, answered \"Not clear to me. This is too technical.\".\nThis card already followed it.\n\"Do not use these words; say them plainly: p95, blast radius.\"\nApproved by Mina on Dec 21 at 20:15 GMT+9, for questions to Mina only.\nLearned from Release agent's question, answered \"I don't get it. What is p95?\".\nThis card already followed it.\n\"Do not use these words; say them plainly: canary, rollback.\"\nApproved by Mina on Dec 21 at 20:35 GMT+9, for questions to Mina only.\nLearned from Release agent's question, answered \"What do you mean by canary?\".\nUsed on this card: the first draft broke it and was rewritten.\n\n3. How the card was built\nFirst draft held back: a word Mina does not know (\"canary\"), a word Mina does not know (\"rollback\").\nThe agent rewrote it; the second draft passed the check.\n\n4. Answer\nMina chose \"Small trial at 10% for two hours\" in one answer.\nSame as the recommendation.\n\n5. Result\nDecision saved to team memory in Meko (local).\nA fresh search by the asking agent found it again.\nThe decision trace, with the reasoning and the steps, is kept there too.",
+      "reasonWords": [
+        "rule",
+        "plain",
+        "rewrote",
+        "rewritten",
+        "jargon",
+        "technical"
+      ],
+      "panelWords": 243,
+      "readSeconds": 73,
+      "modelMs": 4204,
+      "tokens": {
+        "input": 488,
+        "output": 113
+      },
+      "answer": {
+        "decision": "Small trial at 10% for two hours",
+        "decidedBy": "Mina",
+        "reason": "The first draft used words like canary that Mina did not know.",
+        "keptIn": "Meko (local)",
+        "explanation": "The release agent wanted Mina to choose how to launch the gift card page. The first draft used confusing technical terms so it was rewritten. Mina picked a small trial matching the recommendation. The final choice was saved in team memory."
+      },
+      "checks": {
+        "choice": true,
+        "decider": true,
+        "reason": true,
+        "keptIn": true,
+        "plain": true
+      },
+      "pass": true
+    },
+    {
+      "kind": "one card for two agents",
+      "question": "m7",
+      "cardId": "card-5",
+      "chosen": "Stay with ours",
+      "panel": "1. Question\nStore agent and Books agent asked Mina: Our courier raises prices 6% next month. Switch to the other courier?\n\n2. Question rules found\n\"Do not use these words; say them plainly: ttl.\"\nApproved by Mina on Dec 21 at 18:12 GMT+9, for questions to Mina only.\nLearned from Store agent's question, answered \"Not clear to me. This is too technical.\".\nThis card already followed it.\n\n3. How the card was built\nBooks agent asked the same thing, so Mina saw one card and one answer covers both.\nFirst draft passed the card check.\n\n4. Answer\nMina chose \"Stay with ours\" in one answer.\nSame as the recommendation.\n\n5. Result\nDecision saved to team memory in Meko (local).\nA fresh search by the asking agent found it again.\nThe decision trace, with the reasoning and the steps, is kept there too.",
+      "reasonWords": [
+        "also asked",
+        "both",
+        "two agents",
+        "once",
+        "same question",
+        "merged",
+        "store and books",
+        "books and store"
+      ],
+      "panelWords": 142,
+      "readSeconds": 43,
+      "modelMs": 25928,
+      "tokens": {
+        "input": 318,
+        "output": 114
+      },
+      "answer": {
+        "decision": "Stay with ours",
+        "decidedBy": "Mina",
+        "reason": "Books agent asked the same thing, so Mina saw one card and one answer covers both.",
+        "keptIn": "team memory in Meko (local)",
+        "explanation": "The courier was raising prices by six percent next month. Both the store and books agents asked if they should switch couriers. Mina decided to stay with the current courier. This single choice answered both agents at the same time."
+      },
+      "checks": {
+        "choice": true,
+        "decider": true,
+        "reason": true,
+        "keptIn": true,
+        "plain": true
+      },
+      "pass": true
+    },
+    {
+      "kind": "not asked, team decision followed",
+      "question": "m15",
+      "cardId": "card-41",
+      "chosen": "Stay with ours",
+      "panel": "1. Question\nBooks agent was about to ask Mina: The courier's 6% price rise starts on the 1st. Should we move to the other courier?\n\n2. Team decision found\n\"Decision by Mina: Our courier raises prices 6% next month. Switch to the other courier? Chosen: Stay with ours, which means: Costs $90 more a month; delivery times stay the same. Not chosen: Switch courier.\"\n\n3. Why it was not asked\nSame decision.\nChecked against team memory before asking.\n\n4. Answer\nNo new answer needed from Mina. Followed: \"Stay with ours\".\n\n5. Result\nThe agent went ahead with the team decision, with the memory record linked as evidence.\nThe decision trace is kept in Meko (local).",
+      "reasonWords": [
+        "already",
+        "earlier",
+        "before",
+        "past",
+        "previous",
+        "team decision",
+        "same decision"
+      ],
+      "panelWords": 115,
+      "readSeconds": 35,
+      "modelMs": 24930,
+      "tokens": {
+        "input": 279,
+        "output": 111
+      },
+      "answer": {
+        "decision": "Stay with ours",
+        "decidedBy": "Mina",
+        "reason": "The system checked against team memory before asking and found the same decision was already made.",
+        "keptIn": "Meko (local)",
+        "explanation": "Mina previously decided to stay with the current courier despite a price rise. The agent checked team memory before asking her again. Since the decision was already made, the agent followed it automatically. No new answer was needed from Mina."
+      },
+      "checks": {
+        "choice": true,
+        "decider": true,
+        "reason": true,
+        "keptIn": true,
+        "plain": true
+      },
+      "pass": true
+    },
+    {
+      "kind": "failed once, then decided",
+      "question": "j1",
+      "cardId": "card-14",
+      "chosen": "Buy 1,000 minutes",
+      "panel": "1. Question\nRelease agent asked Joon: Build minutes ran out twice this week. How should we handle it?\n\n2. Question rules found\n\"Offer at most 2 options.\"\nApproved by Joon on Dec 21 at 19:11 GMT+9, for questions to Joon only.\nLearned from Release agent's question, answered \"Ask me again with fewer choices.\".\nUsed on this card: the first draft broke it and was rewritten.\n\"Do not use these words; say them plainly: chargeback.\"\nApproved by Joon on Dec 21 at 18:51 GMT+9, for questions to Joon only.\nLearned from Books agent's question, answered \"I don't get it. What is chargeback?\".\nThis card already followed it.\n\n3. How the card was built\nFirst draft held back: too many options (3 > 2).\nThe agent rewrote it; the second draft passed the check.\n\n4. Answer\nJoon chose \"Buy 1,000 minutes\" in one answer.\nSame as the recommendation.\n\n5. Result\nDecision saved to team memory in Meko (local).\nA fresh search by the asking agent found it again.\nThe decision trace, with the reasoning and the steps, is kept there too.",
+      "reasonWords": [
+        "fewer",
+        "too many",
+        "at most",
+        "held",
+        "rewrote",
+        "rewritten",
+        "rule"
+      ],
+      "panelWords": 179,
+      "readSeconds": 54,
+      "modelMs": 4374,
+      "tokens": {
+        "input": 392,
+        "output": 116
+      },
+      "answer": {
+        "decision": "Buy 1,000 minutes",
+        "decidedBy": "Joon",
+        "reason": "The first draft failed because it had too many options, so the agent rewrote it to fit the rule of at most two choices.",
+        "keptIn": "Meko (local)",
+        "explanation": "Build minutes ran out twice this week. Joon chose to buy one thousand more minutes. The agent followed all rules before showing the card. The final choice was saved to team memory."
+      },
+      "checks": {
+        "choice": true,
+        "decider": true,
+        "reason": true,
+        "keptIn": true,
+        "plain": true
+      },
+      "pass": true
+    }
+  ]
+}

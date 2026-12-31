@@ -1,0 +1,57 @@
+{
+ "72257ea6811deaa6993d4f725c6d3ee147234182572eccd2730869a481f956b9": {
+  "at": "2026-12-19T14:20:13.298Z",
+  "reply": {
+   "text": "{\n  \"decision\": \"Reorder 200 coffee filters\",\n  \"decidedBy\": \"Mina\",\n  \"reason\": \"The card followed the rule to use plain words instead of technical jargon like ttl.\",\n  \"keptIn\": \"Meko team memory\",\n  \"explanation\": \"Mina agreed to reorder the filters because they are selling out fast. Her answer matched the store agent's recommendation. The choice was saved so the agent can find it again later. Everything is stored securely in the local team memory.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 305,
+    "output": 117
+   }
+  }
+ },
+ "8361fbd803f26e062ba47f6bb993e6ddc3775203f148aa9c90a82259c36c81d0": {
+  "at": "2026-12-19T14:20:17.502Z",
+  "reply": {
+   "text": "{\n  \"decision\": \"Small trial at 10% for two hours\",\n  \"decidedBy\": \"Mina\",\n  \"reason\": \"The first draft used words like canary that Mina did not know.\",\n  \"keptIn\": \"Meko (local)\",\n  \"explanation\": \"The release agent wanted Mina to choose how to launch the gift card page. The first draft used confusing technical terms so it was rewritten. Mina picked a small trial matching the recommendation. The final choice was saved in team memory.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 488,
+    "output": 113
+   }
+  }
+ },
+ "fb3fa4d070cf01737415b80c24e9871a7326dec85566a091666a48de02948fb0": {
+  "at": "2026-12-19T14:20:43.432Z",
+  "reply": {
+   "text": "{\n  \"decision\": \"Stay with ours\",\n  \"decidedBy\": \"Mina\",\n  \"reason\": \"Books agent asked the same thing, so Mina saw one card and one answer covers both.\",\n  \"keptIn\": \"team memory in Meko (local)\",\n  \"explanation\": \"The courier was raising prices by six percent next month. Both the store and books agents asked if they should switch couriers. Mina decided to stay with the current courier. This single choice answered both agents at the same time.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 318,
+    "output": 114
+   }
+  }
+ },
+ "675b25e34c56a35e4fc493f78b6ce4aad79e6151312798776efe0a98e745bf0b": {
+  "at": "2026-12-19T14:21:08.362Z",
+  "reply": {
+   "text": "{\n  \"decision\": \"Stay with ours\",\n  \"decidedBy\": \"Mina\",\n  \"reason\": \"The system checked against team memory before asking and found the same decision was already made.\",\n  \"keptIn\": \"Meko (local)\",\n  \"explanation\": \"Mina previously decided to stay with the current courier despite a price rise. The agent checked team memory before asking her again. Since the decision was already made, the agent followed it automatically. No new answer was needed from Mina.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 279,
+    "output": 111
+   }
+  }
+ },
+ "8ec3718d6df31c1fffa151bff266a79d1d10f9777af5565b21b71a76a5aaf9c4": {
+  "at": "2026-12-19T14:21:12.737Z",
+  "reply": {
+   "text": "{\n  \"decision\": \"Buy 1,000 minutes\",\n  \"decidedBy\": \"Joon\",\n  \"reason\": \"The first draft failed because it had too many options, so the agent rewrote it to fit the rule of at most two choices.\",\n  \"keptIn\": \"Meko (local)\",\n  \"explanation\": \"Build minutes ran out twice this week. Joon chose to buy one thousand more minutes. The agent followed all rules before showing the card. The final choice was saved to team memory.\"\n}",
+   "model": "gemini-3.5-flash-lite",
+   "usage": {
+    "input": 392,
+    "output": 116
+   }
+  }
+ }
+}
